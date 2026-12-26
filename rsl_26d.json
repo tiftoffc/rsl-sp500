@@ -15,13 +15,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 1,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 1.1836,
     "last_5_ranks": [
       1
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 5
   },
   {
@@ -40,7 +40,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 2,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.1777,
     "last_5_ranks": [
       2
@@ -90,13 +90,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 4,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.1368,
     "last_5_ranks": [
       4
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 19
   },
   {
@@ -115,13 +115,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 5,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 1.1358,
     "last_5_ranks": [
       5
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 13
   },
   {
@@ -140,13 +140,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 6,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.0958,
     "last_5_ranks": [
       6
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 2
   },
   {
@@ -165,7 +165,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 7,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 1.1238,
     "last_5_ranks": [
       7
@@ -190,13 +190,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 8,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 1.0857,
     "last_5_ranks": [
       8
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 473
   },
   {
@@ -215,13 +215,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 9,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 1.1475,
     "last_5_ranks": [
       9
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 373
   },
   {
@@ -240,7 +240,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 10,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 1.1161,
     "last_5_ranks": [
       10
@@ -265,7 +265,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 11,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 1.116,
     "last_5_ranks": [
       11
@@ -290,13 +290,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 12,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 1.1087,
     "last_5_ranks": [
       12
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 98
   },
   {
@@ -315,7 +315,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 13,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 1.107,
     "last_5_ranks": [
       13
@@ -340,7 +340,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 14,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 1.1035,
     "last_5_ranks": [
       14
@@ -365,13 +365,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 15,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 1.0613,
     "last_5_ranks": [
       15
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 4
   },
   {
@@ -465,7 +465,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 19,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 1.0772,
     "last_5_ranks": [
       19
@@ -490,7 +490,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 20,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.0419,
     "last_5_ranks": [
       20
@@ -515,13 +515,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 21,
-    "delta": 22,
+    "delta": 0,
     "rsl_vs_sector": 1.0707,
     "last_5_ranks": [
       21
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 331
   },
   {
@@ -540,7 +540,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 22,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 1.0701,
     "last_5_ranks": [
       22
@@ -565,13 +565,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 23,
-    "delta": 46,
+    "delta": 0,
     "rsl_vs_sector": 1.0615,
     "last_5_ranks": [
       23
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 463
   },
   {
@@ -590,13 +590,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 24,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.0894,
     "last_5_ranks": [
       24
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 392
   },
   {
@@ -615,7 +615,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 25,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 1.0945,
     "last_5_ranks": [
       25
@@ -640,13 +640,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 26,
-    "delta": 9,
+    "delta": 0,
     "rsl_vs_sector": 1.058,
     "last_5_ranks": [
       26
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 406
   },
   {
@@ -665,13 +665,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 27,
-    "delta": 58,
+    "delta": 0,
     "rsl_vs_sector": 1.0826,
     "last_5_ranks": [
       27
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 62
   },
   {
@@ -690,7 +690,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 28,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 1.0531,
     "last_5_ranks": [
       28
@@ -715,13 +715,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 29,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 1.0204,
     "last_5_ranks": [
       29
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 21
   },
   {
@@ -740,7 +740,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 30,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 1.0509,
     "last_5_ranks": [
       30
@@ -765,13 +765,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 31,
-    "delta": 13,
+    "delta": 0,
     "rsl_vs_sector": 1.0506,
     "last_5_ranks": [
       31
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 55
   },
   {
@@ -790,7 +790,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 32,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 1.0795,
     "last_5_ranks": [
       32
@@ -815,13 +815,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 33,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 1.0973,
     "last_5_ranks": [
       33
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 478
   },
   {
@@ -840,7 +840,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 34,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 1.0088,
     "last_5_ranks": [
       34
@@ -865,7 +865,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 35,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.0402,
     "last_5_ranks": [
       35
@@ -890,7 +890,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 36,
-    "delta": -12,
+    "delta": 0,
     "rsl_vs_sector": 1.04,
     "last_5_ranks": [
       36
@@ -915,13 +915,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 37,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 1.0999,
     "last_5_ranks": [
       37
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 97
   },
   {
@@ -940,7 +940,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 38,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.0667,
     "last_5_ranks": [
       38
@@ -965,13 +965,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 39,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.0381,
     "last_5_ranks": [
       39
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 27
   },
   {
@@ -990,7 +990,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 40,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 1.0685,
     "last_5_ranks": [
       40
@@ -1015,7 +1015,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 41,
-    "delta": -13,
+    "delta": 0,
     "rsl_vs_sector": 1.0376,
     "last_5_ranks": [
       41
@@ -1040,7 +1040,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 42,
-    "delta": -17,
+    "delta": 0,
     "rsl_vs_sector": 1.0971,
     "last_5_ranks": [
       42
@@ -1065,13 +1065,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 43,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.0049,
     "last_5_ranks": [
       43
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 384
   },
   {
@@ -1090,13 +1090,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 44,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 1.0014,
     "last_5_ranks": [
       44
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 30
   },
   {
@@ -1115,13 +1115,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 45,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 1.0328,
     "last_5_ranks": [
       45
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 44
   },
   {
@@ -1140,13 +1140,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 46,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 1.063,
     "last_5_ranks": [
       46
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 56
   },
   {
@@ -1165,7 +1165,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 47,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 1.0493,
     "last_5_ranks": [
       47
@@ -1190,13 +1190,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 48,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.999,
     "last_5_ranks": [
       48
     ],
     "days_in_top50": 1,
-    "score": 3,
+    "score": 2,
     "rank_other": 31
   },
   {
@@ -1215,13 +1215,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 49,
-    "delta": 9,
+    "delta": 0,
     "rsl_vs_sector": 1.0464,
     "last_5_ranks": [
       49
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 23
   },
   {
@@ -1240,13 +1240,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 50,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 1.0463,
     "last_5_ranks": [
       50
     ],
     "days_in_top50": 1,
-    "score": 4,
+    "score": 3,
     "rank_other": 43
   },
   {
@@ -1265,13 +1265,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 51,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 1.0563,
     "last_5_ranks": [
       51
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 65
   },
   {
@@ -1290,13 +1290,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 52,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.0553,
     "last_5_ranks": [
       52
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 136
   },
   {
@@ -1315,13 +1315,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 53,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 1.0865,
     "last_5_ranks": [
       53
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 308
   },
   {
@@ -1340,7 +1340,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 54,
-    "delta": -22,
+    "delta": 0,
     "rsl_vs_sector": 1.0871,
     "last_5_ranks": [
       54
@@ -1365,7 +1365,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 55,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 1.0511,
     "last_5_ranks": [
       55
@@ -1390,13 +1390,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 56,
-    "delta": 5,
+    "delta": 0,
     "rsl_vs_sector": 1.0537,
     "last_5_ranks": [
       56
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 6
   },
   {
@@ -1415,13 +1415,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 57,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 1.0526,
     "last_5_ranks": [
       57
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 25
   },
   {
@@ -1440,13 +1440,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 58,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 1.0455,
     "last_5_ranks": [
       58
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 178
   },
   {
@@ -1490,13 +1490,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 60,
-    "delta": 15,
+    "delta": 0,
     "rsl_vs_sector": 1.0367,
     "last_5_ranks": [
       60
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 140
   },
   {
@@ -1515,13 +1515,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 61,
-    "delta": 16,
+    "delta": 0,
     "rsl_vs_sector": 1.0198,
     "last_5_ranks": [
       61
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 11
   },
   {
@@ -1540,7 +1540,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 62,
-    "delta": -16,
+    "delta": 0,
     "rsl_vs_sector": 1.0496,
     "last_5_ranks": [
       62
@@ -1565,13 +1565,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 63,
-    "delta": 9,
+    "delta": 0,
     "rsl_vs_sector": 0.9873,
     "last_5_ranks": [
       63
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 171
   },
   {
@@ -1590,13 +1590,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 64,
-    "delta": 12,
+    "delta": 0,
     "rsl_vs_sector": 1.0452,
     "last_5_ranks": [
       64
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 433
   },
   {
@@ -1615,13 +1615,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 65,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 1.0698,
     "last_5_ranks": [
       65
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 356
   },
   {
@@ -1640,13 +1640,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 66,
-    "delta": 54,
+    "delta": 0,
     "rsl_vs_sector": 1.017,
     "last_5_ranks": [
       66
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 229
   },
   {
@@ -1665,13 +1665,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 67,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.9849,
     "last_5_ranks": [
       67
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 83
   },
   {
@@ -1690,7 +1690,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 68,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 1.0423,
     "last_5_ranks": [
       68
@@ -1715,13 +1715,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 69,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.9841,
     "last_5_ranks": [
       69
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 12
   },
   {
@@ -1740,13 +1740,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 70,
-    "delta": 9,
+    "delta": 0,
     "rsl_vs_sector": 1.0307,
     "last_5_ranks": [
       70
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 71
   },
   {
@@ -1765,13 +1765,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 71,
-    "delta": 15,
+    "delta": 0,
     "rsl_vs_sector": 1.0439,
     "last_5_ranks": [
       71
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 88
   },
   {
@@ -1790,13 +1790,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 72,
-    "delta": 19,
+    "delta": 0,
     "rsl_vs_sector": 1.0377,
     "last_5_ranks": [
       72
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 173
   },
   {
@@ -1815,7 +1815,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 73,
-    "delta": -26,
+    "delta": 0,
     "rsl_vs_sector": 1.0134,
     "last_5_ranks": [
       73
@@ -1840,7 +1840,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 74,
-    "delta": -41,
+    "delta": 0,
     "rsl_vs_sector": 1.0133,
     "last_5_ranks": [
       74
@@ -1865,13 +1865,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 75,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 1.04,
     "last_5_ranks": [
       75
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 85
   },
   {
@@ -1890,7 +1890,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 76,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 1.0711,
     "last_5_ranks": [
       76
@@ -1915,7 +1915,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 77,
-    "delta": -15,
+    "delta": 0,
     "rsl_vs_sector": 1.0357,
     "last_5_ranks": [
       77
@@ -1940,13 +1940,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 78,
-    "delta": 16,
+    "delta": 0,
     "rsl_vs_sector": 1.0355,
     "last_5_ranks": [
       78
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 84
   },
   {
@@ -1965,7 +1965,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 79,
-    "delta": -28,
+    "delta": 0,
     "rsl_vs_sector": 1.0117,
     "last_5_ranks": [
       79
@@ -1990,13 +1990,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 80,
-    "delta": 12,
+    "delta": 0,
     "rsl_vs_sector": 1.0337,
     "last_5_ranks": [
       80
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 138
   },
   {
@@ -2015,7 +2015,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 81,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 0.9788,
     "last_5_ranks": [
       81
@@ -2040,13 +2040,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 82,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.0256,
     "last_5_ranks": [
       82
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 192
   },
   {
@@ -2065,13 +2065,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 83,
-    "delta": 27,
+    "delta": 0,
     "rsl_vs_sector": 1.0383,
     "last_5_ranks": [
       83
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 16
   },
   {
@@ -2090,7 +2090,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 84,
-    "delta": -46,
+    "delta": 0,
     "rsl_vs_sector": 1.0083,
     "last_5_ranks": [
       84
@@ -2115,13 +2115,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 85,
-    "delta": 20,
+    "delta": 0,
     "rsl_vs_sector": 1.0243,
     "last_5_ranks": [
       85
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 290
   },
   {
@@ -2140,13 +2140,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 86,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.0368,
     "last_5_ranks": [
       86
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 205
   },
   {
@@ -2165,13 +2165,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 87,
-    "delta": 22,
+    "delta": 0,
     "rsl_vs_sector": 1.0236,
     "last_5_ranks": [
       87
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 146
   },
   {
@@ -2190,13 +2190,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 88,
-    "delta": 30,
+    "delta": 0,
     "rsl_vs_sector": 1.0338,
     "last_5_ranks": [
       88
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 302
   },
   {
@@ -2215,7 +2215,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 89,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 1.0316,
     "last_5_ranks": [
       89
@@ -2240,13 +2240,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 90,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 1.031,
     "last_5_ranks": [
       90
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 466
   },
   {
@@ -2265,13 +2265,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 91,
-    "delta": 20,
+    "delta": 0,
     "rsl_vs_sector": 1.0627,
     "last_5_ranks": [
       91
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 38
   },
   {
@@ -2290,13 +2290,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 92,
-    "delta": 21,
+    "delta": 0,
     "rsl_vs_sector": 1.0039,
     "last_5_ranks": [
       92
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 22
   },
   {
@@ -2315,13 +2315,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 93,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 1.0039,
     "last_5_ranks": [
       93
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 34
   },
   {
@@ -2340,7 +2340,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 94,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.0297,
     "last_5_ranks": [
       94
@@ -2365,13 +2365,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 95,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 1.0189,
     "last_5_ranks": [
       95
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 292
   },
   {
@@ -2390,7 +2390,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 96,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 1.0287,
     "last_5_ranks": [
       96
@@ -2415,7 +2415,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 97,
-    "delta": -41,
+    "delta": 0,
     "rsl_vs_sector": 1.0022,
     "last_5_ranks": [
       97
@@ -2440,13 +2440,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 98,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 1.0278,
     "last_5_ranks": [
       98
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 157
   },
   {
@@ -2465,7 +2465,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 99,
-    "delta": -26,
+    "delta": 0,
     "rsl_vs_sector": 1.0277,
     "last_5_ranks": [
       99
@@ -2490,7 +2490,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 100,
-    "delta": -13,
+    "delta": 0,
     "rsl_vs_sector": 1.0589,
     "last_5_ranks": [
       100
@@ -2515,13 +2515,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 101,
-    "delta": 25,
+    "delta": 0,
     "rsl_vs_sector": 1.0167,
     "last_5_ranks": [
       101
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 149
   },
   {
@@ -2540,13 +2540,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 102,
-    "delta": 14,
+    "delta": 0,
     "rsl_vs_sector": 1.0511,
     "last_5_ranks": [
       102
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 33
   },
   {
@@ -2565,13 +2565,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 103,
-    "delta": 19,
+    "delta": 0,
     "rsl_vs_sector": 1.0158,
     "last_5_ranks": [
       103
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 195
   },
   {
@@ -2590,13 +2590,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 104,
-    "delta": 13,
+    "delta": 0,
     "rsl_vs_sector": 1.0261,
     "last_5_ranks": [
       104
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 68
   },
   {
@@ -2615,13 +2615,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 105,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 1.0286,
     "last_5_ranks": [
       105
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 46
   },
   {
@@ -2640,13 +2640,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 106,
-    "delta": 22,
+    "delta": 0,
     "rsl_vs_sector": 1.0153,
     "last_5_ranks": [
       106
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 304
   },
   {
@@ -2665,7 +2665,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 107,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 1.0284,
     "last_5_ranks": [
       107
@@ -2690,13 +2690,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 108,
-    "delta": 36,
+    "delta": 0,
     "rsl_vs_sector": 0.9684,
     "last_5_ranks": [
       108
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 245
   },
   {
@@ -2715,7 +2715,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 109,
-    "delta": -10,
+    "delta": 0,
     "rsl_vs_sector": 1.0276,
     "last_5_ranks": [
       109
@@ -2740,13 +2740,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 110,
-    "delta": 5,
+    "delta": 0,
     "rsl_vs_sector": 1.0558,
     "last_5_ranks": [
       110
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 391
   },
   {
@@ -2765,7 +2765,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 111,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 0.9667,
     "last_5_ranks": [
       111
@@ -2790,7 +2790,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 112,
-    "delta": -17,
+    "delta": 0,
     "rsl_vs_sector": 1.0557,
     "last_5_ranks": [
       112
@@ -2815,13 +2815,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 113,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 1.0254,
     "last_5_ranks": [
       113
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 79
   },
   {
@@ -2840,7 +2840,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 114,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 1.0464,
     "last_5_ranks": [
       114
@@ -2865,13 +2865,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 115,
-    "delta": 28,
+    "delta": 0,
     "rsl_vs_sector": 1.0248,
     "last_5_ranks": [
       115
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 318
   },
   {
@@ -2890,13 +2890,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 116,
-    "delta": 16,
+    "delta": 0,
     "rsl_vs_sector": 1.0281,
     "last_5_ranks": [
       116
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 283
   },
   {
@@ -2915,13 +2915,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 117,
-    "delta": 21,
+    "delta": 0,
     "rsl_vs_sector": 1.0113,
     "last_5_ranks": [
       117
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 206
   },
   {
@@ -2940,7 +2940,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 118,
-    "delta": -12,
+    "delta": 0,
     "rsl_vs_sector": 1.0242,
     "last_5_ranks": [
       118
@@ -2965,13 +2965,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 119,
-    "delta": 16,
+    "delta": 0,
     "rsl_vs_sector": 0.9639,
     "last_5_ranks": [
       119
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 416
   },
   {
@@ -2990,13 +2990,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 120,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 0.9941,
     "last_5_ranks": [
       120
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 170
   },
   {
@@ -3015,7 +3015,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 121,
-    "delta": -21,
+    "delta": 0,
     "rsl_vs_sector": 1.0202,
     "last_5_ranks": [
       121
@@ -3040,7 +3040,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 122,
-    "delta": -32,
+    "delta": 0,
     "rsl_vs_sector": 0.9938,
     "last_5_ranks": [
       122
@@ -3065,7 +3065,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 123,
-    "delta": -20,
+    "delta": 0,
     "rsl_vs_sector": 0.9938,
     "last_5_ranks": [
       123
@@ -3090,13 +3090,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 124,
-    "delta": 5,
+    "delta": 0,
     "rsl_vs_sector": 0.9634,
     "last_5_ranks": [
       124
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 420
   },
   {
@@ -3115,13 +3115,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 125,
-    "delta": 43,
+    "delta": 0,
     "rsl_vs_sector": 1.0228,
     "last_5_ranks": [
       125
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 174
   },
   {
@@ -3140,7 +3140,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 126,
-    "delta": -52,
+    "delta": 0,
     "rsl_vs_sector": 1.0441,
     "last_5_ranks": [
       126
@@ -3165,13 +3165,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 127,
-    "delta": 28,
+    "delta": 0,
     "rsl_vs_sector": 1.0436,
     "last_5_ranks": [
       127
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 39
   },
   {
@@ -3190,7 +3190,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 128,
-    "delta": -9,
+    "delta": 0,
     "rsl_vs_sector": 1.0089,
     "last_5_ranks": [
       128
@@ -3215,13 +3215,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 129,
-    "delta": 21,
+    "delta": 0,
     "rsl_vs_sector": 0.9625,
     "last_5_ranks": [
       129
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 343
   },
   {
@@ -3240,7 +3240,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 130,
-    "delta": -16,
+    "delta": 0,
     "rsl_vs_sector": 1.0186,
     "last_5_ranks": [
       130
@@ -3265,13 +3265,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 131,
-    "delta": 213,
+    "delta": 0,
     "rsl_vs_sector": 1.0496,
     "last_5_ranks": [
       131
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 268
   },
   {
@@ -3290,13 +3290,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 132,
-    "delta": 40,
+    "delta": 0,
     "rsl_vs_sector": 1.0208,
     "last_5_ranks": [
       132
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 101
   },
   {
@@ -3315,7 +3315,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 133,
-    "delta": -9,
+    "delta": 0,
     "rsl_vs_sector": 1.0172,
     "last_5_ranks": [
       133
@@ -3340,7 +3340,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 134,
-    "delta": -9,
+    "delta": 0,
     "rsl_vs_sector": 0.9906,
     "last_5_ranks": [
       134
@@ -3365,7 +3365,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 135,
-    "delta": -53,
+    "delta": 0,
     "rsl_vs_sector": 0.9904,
     "last_5_ranks": [
       135
@@ -3390,13 +3390,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 136,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 1.0403,
     "last_5_ranks": [
       136
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 40
   },
   {
@@ -3415,13 +3415,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 137,
-    "delta": 19,
+    "delta": 0,
     "rsl_vs_sector": 1.0056,
     "last_5_ranks": [
       137
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 259
   },
   {
@@ -3440,13 +3440,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 138,
-    "delta": 32,
+    "delta": 0,
     "rsl_vs_sector": 1.0123,
     "last_5_ranks": [
       138
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 345
   },
   {
@@ -3465,7 +3465,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 139,
-    "delta": -31,
+    "delta": 0,
     "rsl_vs_sector": 1.0153,
     "last_5_ranks": [
       139
@@ -3490,13 +3490,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 140,
-    "delta": 77,
+    "delta": 0,
     "rsl_vs_sector": 1.0045,
     "last_5_ranks": [
       140
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 270
   },
   {
@@ -3515,13 +3515,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 141,
-    "delta": 23,
+    "delta": 0,
     "rsl_vs_sector": 1.0113,
     "last_5_ranks": [
       141
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 470
   },
   {
@@ -3540,13 +3540,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 142,
-    "delta": 11,
+    "delta": 0,
     "rsl_vs_sector": 1.0109,
     "last_5_ranks": [
       142
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 430
   },
   {
@@ -3565,7 +3565,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 143,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 1.0139,
     "last_5_ranks": [
       143
@@ -3590,13 +3590,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 144,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 1.01,
     "last_5_ranks": [
       144
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 166
   },
   {
@@ -3615,7 +3615,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 145,
-    "delta": -82,
+    "delta": 0,
     "rsl_vs_sector": 0.986,
     "last_5_ranks": [
       145
@@ -3640,7 +3640,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 146,
-    "delta": -12,
+    "delta": 0,
     "rsl_vs_sector": 1.0149,
     "last_5_ranks": [
       146
@@ -3665,7 +3665,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 147,
-    "delta": -14,
+    "delta": 0,
     "rsl_vs_sector": 1.0356,
     "last_5_ranks": [
       147
@@ -3690,7 +3690,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 148,
-    "delta": -9,
+    "delta": 0,
     "rsl_vs_sector": 1.0114,
     "last_5_ranks": [
       148
@@ -3740,13 +3740,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 150,
-    "delta": 13,
+    "delta": 0,
     "rsl_vs_sector": 1.0107,
     "last_5_ranks": [
       150
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 168
   },
   {
@@ -3765,7 +3765,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 151,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 1.0134,
     "last_5_ranks": [
       151
@@ -3790,7 +3790,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 152,
-    "delta": -72,
+    "delta": 0,
     "rsl_vs_sector": 1.0105,
     "last_5_ranks": [
       152
@@ -3815,13 +3815,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 153,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 1.0133,
     "last_5_ranks": [
       153
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 14
   },
   {
@@ -3840,7 +3840,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 154,
-    "delta": -33,
+    "delta": 0,
     "rsl_vs_sector": 1.0102,
     "last_5_ranks": [
       154
@@ -3865,13 +3865,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 155,
-    "delta": 24,
+    "delta": 0,
     "rsl_vs_sector": 0.9991,
     "last_5_ranks": [
       155
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 253
   },
   {
@@ -3890,7 +3890,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 156,
-    "delta": -16,
+    "delta": 0,
     "rsl_vs_sector": 1.0091,
     "last_5_ranks": [
       156
@@ -3915,13 +3915,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 157,
-    "delta": 26,
+    "delta": 0,
     "rsl_vs_sector": 0.9525,
     "last_5_ranks": [
       157
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 360
   },
   {
@@ -3940,13 +3940,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 158,
-    "delta": 78,
+    "delta": 0,
     "rsl_vs_sector": 1.0081,
     "last_5_ranks": [
       158
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 348
   },
   {
@@ -3990,13 +3990,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 160,
-    "delta": 11,
+    "delta": 0,
     "rsl_vs_sector": 1.0076,
     "last_5_ranks": [
       160
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 186
   },
   {
@@ -4015,13 +4015,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 161,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 1.0315,
     "last_5_ranks": [
       161
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 45
   },
   {
@@ -4040,7 +4040,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 162,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 1.0384,
     "last_5_ranks": [
       162
@@ -4065,7 +4065,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 163,
-    "delta": -32,
+    "delta": 0,
     "rsl_vs_sector": 1.0072,
     "last_5_ranks": [
       163
@@ -4090,13 +4090,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 164,
-    "delta": 23,
+    "delta": 0,
     "rsl_vs_sector": 1.0092,
     "last_5_ranks": [
       164
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 200
   },
   {
@@ -4115,13 +4115,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 165,
-    "delta": 15,
+    "delta": 0,
     "rsl_vs_sector": 1.0054,
     "last_5_ranks": [
       165
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 95
   },
   {
@@ -4140,7 +4140,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 166,
-    "delta": -25,
+    "delta": 0,
     "rsl_vs_sector": 1.0363,
     "last_5_ranks": [
       166
@@ -4165,7 +4165,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 167,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 1.0079,
     "last_5_ranks": [
       167
@@ -4190,7 +4190,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 168,
-    "delta": -14,
+    "delta": 0,
     "rsl_vs_sector": 0.9787,
     "last_5_ranks": [
       168
@@ -4215,7 +4215,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 169,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 1.0016,
     "last_5_ranks": [
       169
@@ -4240,7 +4240,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 170,
-    "delta": -40,
+    "delta": 0,
     "rsl_vs_sector": 0.9785,
     "last_5_ranks": [
       170
@@ -4265,13 +4265,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 171,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 1.0043,
     "last_5_ranks": [
       171
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 248
   },
   {
@@ -4290,7 +4290,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 172,
-    "delta": -20,
+    "delta": 0,
     "rsl_vs_sector": 1.0041,
     "last_5_ranks": [
       172
@@ -4315,13 +4315,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 173,
-    "delta": 17,
+    "delta": 0,
     "rsl_vs_sector": 1.0355,
     "last_5_ranks": [
       173
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 320
   },
   {
@@ -4340,13 +4340,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 174,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 1.01,
     "last_5_ranks": [
       174
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 254
   },
   {
@@ -4365,7 +4365,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 175,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 1.0065,
     "last_5_ranks": [
       175
@@ -4390,7 +4390,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 176,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 1.0277,
     "last_5_ranks": [
       176
@@ -4415,7 +4415,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 177,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.0276,
     "last_5_ranks": [
       177
@@ -4440,7 +4440,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 178,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.0061,
     "last_5_ranks": [
       178
@@ -4465,7 +4465,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 179,
-    "delta": -43,
+    "delta": 0,
     "rsl_vs_sector": 0.9772,
     "last_5_ranks": [
       179
@@ -4490,13 +4490,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 180,
-    "delta": 24,
+    "delta": 0,
     "rsl_vs_sector": 1.0029,
     "last_5_ranks": [
       180
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 90
   },
   {
@@ -4515,7 +4515,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 181,
-    "delta": -30,
+    "delta": 0,
     "rsl_vs_sector": 1.0028,
     "last_5_ranks": [
       181
@@ -4565,13 +4565,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 183,
-    "delta": 35,
+    "delta": 0,
     "rsl_vs_sector": 1.0343,
     "last_5_ranks": [
       183
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 191
   },
   {
@@ -4590,7 +4590,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 184,
-    "delta": -17,
+    "delta": 0,
     "rsl_vs_sector": 1.034,
     "last_5_ranks": [
       184
@@ -4615,13 +4615,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 185,
-    "delta": 26,
+    "delta": 0,
     "rsl_vs_sector": 1.0049,
     "last_5_ranks": [
       185
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 440
   },
   {
@@ -4640,13 +4640,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 186,
-    "delta": 22,
+    "delta": 0,
     "rsl_vs_sector": 1.026,
     "last_5_ranks": [
       186
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 80
   },
   {
@@ -4665,7 +4665,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 187,
-    "delta": -21,
+    "delta": 0,
     "rsl_vs_sector": 1.0259,
     "last_5_ranks": [
       187
@@ -4690,13 +4690,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 188,
-    "delta": 43,
+    "delta": 0,
     "rsl_vs_sector": 0.946,
     "last_5_ranks": [
       188
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 78
   },
   {
@@ -4715,13 +4715,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 189,
-    "delta": 24,
+    "delta": 0,
     "rsl_vs_sector": 1.0041,
     "last_5_ranks": [
       189
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 299
   },
   {
@@ -4740,13 +4740,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 190,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 1.0008,
     "last_5_ranks": [
       190
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 398
   },
   {
@@ -4765,13 +4765,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 191,
-    "delta": 31,
+    "delta": 0,
     "rsl_vs_sector": 1.0004,
     "last_5_ranks": [
       191
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 49
   },
   {
@@ -4790,13 +4790,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 192,
-    "delta": 40,
+    "delta": 0,
     "rsl_vs_sector": 1.0025,
     "last_5_ranks": [
       192
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 197
   },
   {
@@ -4815,13 +4815,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 193,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 0.9997,
     "last_5_ranks": [
       193
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 284
   },
   {
@@ -4840,13 +4840,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 194,
-    "delta": 22,
+    "delta": 0,
     "rsl_vs_sector": 1.0302,
     "last_5_ranks": [
       194
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 423
   },
   {
@@ -4865,7 +4865,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 195,
-    "delta": -14,
+    "delta": 0,
     "rsl_vs_sector": 1.0312,
     "last_5_ranks": [
       195
@@ -4890,13 +4890,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 196,
-    "delta": 30,
+    "delta": 0,
     "rsl_vs_sector": 1.0297,
     "last_5_ranks": [
       196
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 217
   },
   {
@@ -4915,13 +4915,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 197,
-    "delta": 18,
+    "delta": 0,
     "rsl_vs_sector": 1.0049,
     "last_5_ranks": [
       197
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 246
   },
   {
@@ -4940,13 +4940,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 198,
-    "delta": 83,
+    "delta": 0,
     "rsl_vs_sector": 0.973,
     "last_5_ranks": [
       198
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 395
   },
   {
@@ -4965,7 +4965,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 199,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 1.0048,
     "last_5_ranks": [
       199
@@ -4990,13 +4990,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 200,
-    "delta": 20,
+    "delta": 0,
     "rsl_vs_sector": 1.0225,
     "last_5_ranks": [
       200
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 339
   },
   {
@@ -5015,13 +5015,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 201,
-    "delta": 11,
+    "delta": 0,
     "rsl_vs_sector": 0.9981,
     "last_5_ranks": [
       201
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 382
   },
   {
@@ -5040,13 +5040,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 202,
-    "delta": 36,
+    "delta": 0,
     "rsl_vs_sector": 1.0218,
     "last_5_ranks": [
       202
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 94
   },
   {
@@ -5065,7 +5065,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 203,
-    "delta": -9,
+    "delta": 0,
     "rsl_vs_sector": 0.9721,
     "last_5_ranks": [
       203
@@ -5090,13 +5090,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 204,
-    "delta": 29,
+    "delta": 0,
     "rsl_vs_sector": 1.0216,
     "last_5_ranks": [
       204
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 184
   },
   {
@@ -5115,7 +5115,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 205,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 1.0289,
     "last_5_ranks": [
       205
@@ -5140,7 +5140,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 206,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.994,
     "last_5_ranks": [
       206
@@ -5165,7 +5165,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 207,
-    "delta": -23,
+    "delta": 0,
     "rsl_vs_sector": 0.9998,
     "last_5_ranks": [
       207
@@ -5190,13 +5190,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 208,
-    "delta": 39,
+    "delta": 0,
     "rsl_vs_sector": 0.9995,
     "last_5_ranks": [
       208
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 337
   },
   {
@@ -5215,13 +5215,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 209,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.9967,
     "last_5_ranks": [
       209
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 363
   },
   {
@@ -5240,13 +5240,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 210,
-    "delta": 163,
+    "delta": 0,
     "rsl_vs_sector": 0.9966,
     "last_5_ranks": [
       210
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 358
   },
   {
@@ -5265,13 +5265,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 211,
-    "delta": 51,
+    "delta": 0,
     "rsl_vs_sector": 0.9933,
     "last_5_ranks": [
       211
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 387
   },
   {
@@ -5290,7 +5290,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 212,
-    "delta": -13,
+    "delta": 0,
     "rsl_vs_sector": 0.9991,
     "last_5_ranks": [
       212
@@ -5315,7 +5315,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 213,
-    "delta": -21,
+    "delta": 0,
     "rsl_vs_sector": 0.9706,
     "last_5_ranks": [
       213
@@ -5340,7 +5340,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 214,
-    "delta": -29,
+    "delta": 0,
     "rsl_vs_sector": 1.0269,
     "last_5_ranks": [
       214
@@ -5365,7 +5365,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 215,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 1.0269,
     "last_5_ranks": [
       215
@@ -5390,7 +5390,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 216,
-    "delta": -71,
+    "delta": 0,
     "rsl_vs_sector": 1.0277,
     "last_5_ranks": [
       216
@@ -5415,13 +5415,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 217,
-    "delta": 11,
+    "delta": 0,
     "rsl_vs_sector": 1.019,
     "last_5_ranks": [
       217
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 66
   },
   {
@@ -5440,13 +5440,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 218,
-    "delta": 23,
+    "delta": 0,
     "rsl_vs_sector": 0.9853,
     "last_5_ranks": [
       218
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 258
   },
   {
@@ -5465,7 +5465,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 219,
-    "delta": -21,
+    "delta": 0,
     "rsl_vs_sector": 0.9979,
     "last_5_ranks": [
       219
@@ -5490,7 +5490,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 220,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.9851,
     "last_5_ranks": [
       220
@@ -5515,7 +5515,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 221,
-    "delta": -30,
+    "delta": 0,
     "rsl_vs_sector": 1.0188,
     "last_5_ranks": [
       221
@@ -5540,7 +5540,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 222,
-    "delta": -34,
+    "delta": 0,
     "rsl_vs_sector": 1.0256,
     "last_5_ranks": [
       222
@@ -5565,13 +5565,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 223,
-    "delta": 21,
+    "delta": 0,
     "rsl_vs_sector": 1.0179,
     "last_5_ranks": [
       223
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 210
   },
   {
@@ -5590,7 +5590,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 224,
-    "delta": -17,
+    "delta": 0,
     "rsl_vs_sector": 0.9942,
     "last_5_ranks": [
       224
@@ -5615,13 +5615,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 225,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 0.9942,
     "last_5_ranks": [
       225
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 435
   },
   {
@@ -5640,13 +5640,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 226,
-    "delta": 141,
+    "delta": 0,
     "rsl_vs_sector": 1.0244,
     "last_5_ranks": [
       226
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 8
   },
   {
@@ -5665,13 +5665,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 227,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 0.9966,
     "last_5_ranks": [
       227
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 142
   },
   {
@@ -5690,7 +5690,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 228,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 0.9838,
     "last_5_ranks": [
       228
@@ -5715,7 +5715,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 229,
-    "delta": -36,
+    "delta": 0,
     "rsl_vs_sector": 0.9938,
     "last_5_ranks": [
       229
@@ -5740,7 +5740,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 230,
-    "delta": -24,
+    "delta": 0,
     "rsl_vs_sector": 1.0248,
     "last_5_ranks": [
       230
@@ -5765,7 +5765,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 231,
-    "delta": -42,
+    "delta": 0,
     "rsl_vs_sector": 0.9936,
     "last_5_ranks": [
       231
@@ -5790,13 +5790,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 232,
-    "delta": 24,
+    "delta": 0,
     "rsl_vs_sector": 1.0172,
     "last_5_ranks": [
       232
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 81
   },
   {
@@ -5815,13 +5815,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 233,
-    "delta": 105,
+    "delta": 0,
     "rsl_vs_sector": 1.0172,
     "last_5_ranks": [
       233
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 215
   },
   {
@@ -5840,13 +5840,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 234,
-    "delta": 220,
+    "delta": 0,
     "rsl_vs_sector": 1.0165,
     "last_5_ranks": [
       234
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 497
   },
   {
@@ -5865,7 +5865,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 235,
-    "delta": -61,
+    "delta": 0,
     "rsl_vs_sector": 0.9672,
     "last_5_ranks": [
       235
@@ -5890,13 +5890,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 236,
-    "delta": 27,
+    "delta": 0,
     "rsl_vs_sector": 1.0242,
     "last_5_ranks": [
       236
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 70
   },
   {
@@ -5915,13 +5915,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 237,
-    "delta": 35,
+    "delta": 0,
     "rsl_vs_sector": 0.9953,
     "last_5_ranks": [
       237
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 115
   },
   {
@@ -5940,7 +5940,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 238,
-    "delta": -43,
+    "delta": 0,
     "rsl_vs_sector": 0.9953,
     "last_5_ranks": [
       238
@@ -5965,13 +5965,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 239,
-    "delta": 11,
+    "delta": 0,
     "rsl_vs_sector": 1.0231,
     "last_5_ranks": [
       239
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 104
   },
   {
@@ -5990,7 +5990,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 240,
-    "delta": -13,
+    "delta": 0,
     "rsl_vs_sector": 1.024,
     "last_5_ranks": [
       240
@@ -6015,13 +6015,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 241,
-    "delta": 12,
+    "delta": 0,
     "rsl_vs_sector": 0.9951,
     "last_5_ranks": [
       241
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 328
   },
   {
@@ -6040,7 +6040,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 242,
-    "delta": -19,
+    "delta": 0,
     "rsl_vs_sector": 0.9894,
     "last_5_ranks": [
       242
@@ -6065,7 +6065,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 243,
-    "delta": -13,
+    "delta": 0,
     "rsl_vs_sector": 0.9894,
     "last_5_ranks": [
       243
@@ -6090,13 +6090,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 244,
-    "delta": 25,
+    "delta": 0,
     "rsl_vs_sector": 0.989,
     "last_5_ranks": [
       244
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 73
   },
   {
@@ -6115,7 +6115,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 245,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 0.9976,
     "last_5_ranks": [
       245
@@ -6140,13 +6140,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 246,
-    "delta": 9,
+    "delta": 0,
     "rsl_vs_sector": 0.9658,
     "last_5_ranks": [
       246
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 493
   },
   {
@@ -6165,13 +6165,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 247,
-    "delta": 19,
+    "delta": 0,
     "rsl_vs_sector": 1.0144,
     "last_5_ranks": [
       247
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 449
   },
   {
@@ -6190,7 +6190,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 248,
-    "delta": -34,
+    "delta": 0,
     "rsl_vs_sector": 0.9935,
     "last_5_ranks": [
       248
@@ -6215,7 +6215,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 249,
-    "delta": -15,
+    "delta": 0,
     "rsl_vs_sector": 0.9877,
     "last_5_ranks": [
       249
@@ -6240,7 +6240,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 250,
-    "delta": -25,
+    "delta": 0,
     "rsl_vs_sector": 0.9934,
     "last_5_ranks": [
       250
@@ -6265,7 +6265,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 251,
-    "delta": -27,
+    "delta": 0,
     "rsl_vs_sector": 0.99,
     "last_5_ranks": [
       251
@@ -6290,13 +6290,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 252,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 0.9959,
     "last_5_ranks": [
       252
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 236
   },
   {
@@ -6315,7 +6315,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 253,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.0213,
     "last_5_ranks": [
       253
@@ -6340,7 +6340,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 254,
-    "delta": -14,
+    "delta": 0,
     "rsl_vs_sector": 1.0134,
     "last_5_ranks": [
       254
@@ -6365,7 +6365,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 255,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 1.0209,
     "last_5_ranks": [
       255
@@ -6390,13 +6390,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 256,
-    "delta": 17,
+    "delta": 0,
     "rsl_vs_sector": 0.9897,
     "last_5_ranks": [
       256
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 161
   },
   {
@@ -6415,13 +6415,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 257,
-    "delta": 21,
+    "delta": 0,
     "rsl_vs_sector": 1.013,
     "last_5_ranks": [
       257
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 185
   },
   {
@@ -6440,7 +6440,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 258,
-    "delta": -15,
+    "delta": 0,
     "rsl_vs_sector": 1.0129,
     "last_5_ranks": [
       258
@@ -6465,7 +6465,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 259,
-    "delta": -10,
+    "delta": 0,
     "rsl_vs_sector": 0.9892,
     "last_5_ranks": [
       259
@@ -6490,13 +6490,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 260,
-    "delta": 25,
+    "delta": 0,
     "rsl_vs_sector": 0.9793,
     "last_5_ranks": [
       260
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 310
   },
   {
@@ -6515,13 +6515,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 261,
-    "delta": 19,
+    "delta": 0,
     "rsl_vs_sector": 1.0204,
     "last_5_ranks": [
       261
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 325
   },
   {
@@ -6540,13 +6540,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 262,
-    "delta": 14,
+    "delta": 0,
     "rsl_vs_sector": 0.9948,
     "last_5_ranks": [
       262
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 294
   },
   {
@@ -6565,7 +6565,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 263,
-    "delta": -24,
+    "delta": 0,
     "rsl_vs_sector": 0.9948,
     "last_5_ranks": [
       263
@@ -6590,13 +6590,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 264,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 0.9856,
     "last_5_ranks": [
       264
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 243
   },
   {
@@ -6615,13 +6615,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 265,
-    "delta": 57,
+    "delta": 0,
     "rsl_vs_sector": 0.988,
     "last_5_ranks": [
       265
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 488
   },
   {
@@ -6640,13 +6640,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 266,
-    "delta": 28,
+    "delta": 0,
     "rsl_vs_sector": 0.9905,
     "last_5_ranks": [
       266
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 410
   },
   {
@@ -6665,7 +6665,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 267,
-    "delta": -16,
+    "delta": 0,
     "rsl_vs_sector": 1.0188,
     "last_5_ranks": [
       267
@@ -6690,13 +6690,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 268,
-    "delta": 24,
+    "delta": 0,
     "rsl_vs_sector": 0.9846,
     "last_5_ranks": [
       268
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 378
   },
   {
@@ -6715,13 +6715,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 269,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 0.9935,
     "last_5_ranks": [
       269
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 220
   },
   {
@@ -6740,7 +6740,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 270,
-    "delta": -25,
+    "delta": 0,
     "rsl_vs_sector": 0.9931,
     "last_5_ranks": [
       270
@@ -6765,13 +6765,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 271,
-    "delta": 58,
+    "delta": 0,
     "rsl_vs_sector": 0.9898,
     "last_5_ranks": [
       271
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 36
   },
   {
@@ -6790,7 +6790,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 272,
-    "delta": -71,
+    "delta": 0,
     "rsl_vs_sector": 1.018,
     "last_5_ranks": [
       272
@@ -6815,13 +6815,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 273,
-    "delta": 17,
+    "delta": 0,
     "rsl_vs_sector": 1.0102,
     "last_5_ranks": [
       273
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 199
   },
   {
@@ -6840,13 +6840,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 274,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.9924,
     "last_5_ranks": [
       274
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 143
   },
   {
@@ -6865,7 +6865,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 275,
-    "delta": -18,
+    "delta": 0,
     "rsl_vs_sector": 0.986,
     "last_5_ranks": [
       275
@@ -6890,7 +6890,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 276,
-    "delta": -118,
+    "delta": 0,
     "rsl_vs_sector": 0.9604,
     "last_5_ranks": [
       276
@@ -6940,7 +6940,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 278,
-    "delta": -32,
+    "delta": 0,
     "rsl_vs_sector": 0.9886,
     "last_5_ranks": [
       278
@@ -6965,7 +6965,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 279,
-    "delta": -11,
+    "delta": 0,
     "rsl_vs_sector": 0.9857,
     "last_5_ranks": [
       279
@@ -6990,7 +6990,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 280,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.9916,
     "last_5_ranks": [
       280
@@ -7015,7 +7015,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 281,
-    "delta": -17,
+    "delta": 0,
     "rsl_vs_sector": 1.0092,
     "last_5_ranks": [
       281
@@ -7040,7 +7040,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 282,
-    "delta": -47,
+    "delta": 0,
     "rsl_vs_sector": 1.0157,
     "last_5_ranks": [
       282
@@ -7065,13 +7065,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 283,
-    "delta": 66,
+    "delta": 0,
     "rsl_vs_sector": 0.9753,
     "last_5_ranks": [
       283
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 176
   },
   {
@@ -7090,7 +7090,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 284,
-    "delta": -23,
+    "delta": 0,
     "rsl_vs_sector": 0.9851,
     "last_5_ranks": [
       284
@@ -7115,7 +7115,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 285,
-    "delta": -27,
+    "delta": 0,
     "rsl_vs_sector": 0.9851,
     "last_5_ranks": [
       285
@@ -7140,7 +7140,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 286,
-    "delta": -32,
+    "delta": 0,
     "rsl_vs_sector": 0.9866,
     "last_5_ranks": [
       286
@@ -7165,13 +7165,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 287,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 1.0073,
     "last_5_ranks": [
       287
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 349
   },
   {
@@ -7190,7 +7190,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 288,
-    "delta": -23,
+    "delta": 0,
     "rsl_vs_sector": 0.9838,
     "last_5_ranks": [
       288
@@ -7215,7 +7215,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 289,
-    "delta": -15,
+    "delta": 0,
     "rsl_vs_sector": 0.9834,
     "last_5_ranks": [
       289
@@ -7240,7 +7240,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 290,
-    "delta": -8,
+    "delta": 0,
     "rsl_vs_sector": 0.9834,
     "last_5_ranks": [
       290
@@ -7265,13 +7265,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 291,
-    "delta": 15,
+    "delta": 0,
     "rsl_vs_sector": 0.986,
     "last_5_ranks": [
       291
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 69
   },
   {
@@ -7290,7 +7290,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 292,
-    "delta": -89,
+    "delta": 0,
     "rsl_vs_sector": 1.0144,
     "last_5_ranks": [
       292
@@ -7315,13 +7315,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 293,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 1.0132,
     "last_5_ranks": [
       293
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 209
   },
   {
@@ -7340,13 +7340,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 294,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 0.9827,
     "last_5_ranks": [
       294
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 152
   },
   {
@@ -7365,7 +7365,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 295,
-    "delta": -25,
+    "delta": 0,
     "rsl_vs_sector": 0.9881,
     "last_5_ranks": [
       295
@@ -7390,7 +7390,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 296,
-    "delta": -37,
+    "delta": 0,
     "rsl_vs_sector": 0.9568,
     "last_5_ranks": [
       296
@@ -7415,7 +7415,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 297,
-    "delta": -11,
+    "delta": 0,
     "rsl_vs_sector": 0.9846,
     "last_5_ranks": [
       297
@@ -7440,7 +7440,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 298,
-    "delta": -15,
+    "delta": 0,
     "rsl_vs_sector": 0.9819,
     "last_5_ranks": [
       298
@@ -7465,13 +7465,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 299,
-    "delta": 33,
+    "delta": 0,
     "rsl_vs_sector": 0.9563,
     "last_5_ranks": [
       299
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 324
   },
   {
@@ -7490,7 +7490,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 300,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 1.0127,
     "last_5_ranks": [
       300
@@ -7515,7 +7515,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 301,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 1.0046,
     "last_5_ranks": [
       301
@@ -7540,13 +7540,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 302,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 0.9839,
     "last_5_ranks": [
       302
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 190
   },
   {
@@ -7565,13 +7565,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 303,
-    "delta": 25,
+    "delta": 0,
     "rsl_vs_sector": 0.9812,
     "last_5_ranks": [
       303
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 48
   },
   {
@@ -7615,13 +7615,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 305,
-    "delta": 47,
+    "delta": 0,
     "rsl_vs_sector": 0.9809,
     "last_5_ranks": [
       305
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 276
   },
   {
@@ -7640,13 +7640,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 306,
-    "delta": 18,
+    "delta": 0,
     "rsl_vs_sector": 0.9865,
     "last_5_ranks": [
       306
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 249
   },
   {
@@ -7665,13 +7665,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 307,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 1.0113,
     "last_5_ranks": [
       307
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 219
   },
   {
@@ -7690,7 +7690,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 308,
-    "delta": -10,
+    "delta": 0,
     "rsl_vs_sector": 0.9832,
     "last_5_ranks": [
       308
@@ -7715,7 +7715,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 309,
-    "delta": -22,
+    "delta": 0,
     "rsl_vs_sector": 0.9803,
     "last_5_ranks": [
       309
@@ -7740,13 +7740,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 310,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 0.9862,
     "last_5_ranks": [
       310
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 182
   },
   {
@@ -7765,13 +7765,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 311,
-    "delta": 14,
+    "delta": 0,
     "rsl_vs_sector": 1.0033,
     "last_5_ranks": [
       311
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 372
   },
   {
@@ -7790,13 +7790,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 312,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 0.9858,
     "last_5_ranks": [
       312
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 145
   },
   {
@@ -7815,7 +7815,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 313,
-    "delta": -14,
+    "delta": 0,
     "rsl_vs_sector": 0.9857,
     "last_5_ranks": [
       313
@@ -7840,13 +7840,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 314,
-    "delta": 12,
+    "delta": 0,
     "rsl_vs_sector": 1.0029,
     "last_5_ranks": [
       314
     ],
     "days_in_top50": 0,
-    "score": 3,
+    "score": 2,
     "rank_other": 139
   },
   {
@@ -7865,7 +7865,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 315,
-    "delta": -14,
+    "delta": 0,
     "rsl_vs_sector": 0.9696,
     "last_5_ranks": [
       315
@@ -7890,7 +7890,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 316,
-    "delta": -11,
+    "delta": 0,
     "rsl_vs_sector": 1.0027,
     "last_5_ranks": [
       316
@@ -7915,7 +7915,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 317,
-    "delta": -171,
+    "delta": 0,
     "rsl_vs_sector": 0.9538,
     "last_5_ranks": [
       317
@@ -7940,7 +7940,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 318,
-    "delta": -9,
+    "delta": 0,
     "rsl_vs_sector": 1.0024,
     "last_5_ranks": [
       318
@@ -7965,7 +7965,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 319,
-    "delta": -19,
+    "delta": 0,
     "rsl_vs_sector": 1.0021,
     "last_5_ranks": [
       319
@@ -7990,13 +7990,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 320,
-    "delta": 43,
+    "delta": 0,
     "rsl_vs_sector": 1.0098,
     "last_5_ranks": [
       320
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 158
   },
   {
@@ -8015,13 +8015,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 321,
-    "delta": 13,
+    "delta": 0,
     "rsl_vs_sector": 0.9756,
     "last_5_ranks": [
       321
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 394
   },
   {
@@ -8040,7 +8040,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 322,
-    "delta": -136,
+    "delta": 0,
     "rsl_vs_sector": 0.953,
     "last_5_ranks": [
       322
@@ -8065,7 +8065,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 323,
-    "delta": -16,
+    "delta": 0,
     "rsl_vs_sector": 0.9781,
     "last_5_ranks": [
       323
@@ -8090,7 +8090,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 324,
-    "delta": -16,
+    "delta": 0,
     "rsl_vs_sector": 0.9682,
     "last_5_ranks": [
       324
@@ -8115,13 +8115,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 325,
-    "delta": 18,
+    "delta": 0,
     "rsl_vs_sector": 1.0012,
     "last_5_ranks": [
       325
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 375
   },
   {
@@ -8140,7 +8140,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 326,
-    "delta": -38,
+    "delta": 0,
     "rsl_vs_sector": 0.9681,
     "last_5_ranks": [
       326
@@ -8165,7 +8165,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 327,
-    "delta": -36,
+    "delta": 0,
     "rsl_vs_sector": 0.9777,
     "last_5_ranks": [
       327
@@ -8190,13 +8190,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 328,
-    "delta": 41,
+    "delta": 0,
     "rsl_vs_sector": 1.0009,
     "last_5_ranks": [
       328
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 494
   },
   {
@@ -8215,7 +8215,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 329,
-    "delta": -9,
+    "delta": 0,
     "rsl_vs_sector": 0.9801,
     "last_5_ranks": [
       329
@@ -8240,13 +8240,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 330,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 1.0006,
     "last_5_ranks": [
       330
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 187
   },
   {
@@ -8265,7 +8265,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 331,
-    "delta": -15,
+    "delta": 0,
     "rsl_vs_sector": 1.0002,
     "last_5_ranks": [
       331
@@ -8290,7 +8290,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 332,
-    "delta": -15,
+    "delta": 0,
     "rsl_vs_sector": 0.9991,
     "last_5_ranks": [
       332
@@ -8315,13 +8315,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 333,
-    "delta": 106,
+    "delta": 0,
     "rsl_vs_sector": 1.0069,
     "last_5_ranks": [
       333
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 251
   },
   {
@@ -8340,13 +8340,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 334,
-    "delta": 12,
+    "delta": 0,
     "rsl_vs_sector": 0.9816,
     "last_5_ranks": [
       334
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 244
   },
   {
@@ -8365,7 +8365,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 335,
-    "delta": -51,
+    "delta": 0,
     "rsl_vs_sector": 0.9755,
     "last_5_ranks": [
       335
@@ -8390,13 +8390,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 336,
-    "delta": 20,
+    "delta": 0,
     "rsl_vs_sector": 0.9986,
     "last_5_ranks": [
       336
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 289
   },
   {
@@ -8415,7 +8415,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 337,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.981,
     "last_5_ranks": [
       337
@@ -8440,13 +8440,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 338,
-    "delta": 28,
+    "delta": 0,
     "rsl_vs_sector": 0.9982,
     "last_5_ranks": [
       338
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 281
   },
   {
@@ -8490,7 +8490,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 340,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 0.9742,
     "last_5_ranks": [
       340
@@ -8515,7 +8515,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 341,
-    "delta": -14,
+    "delta": 0,
     "rsl_vs_sector": 0.9644,
     "last_5_ranks": [
       341
@@ -8540,13 +8540,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 342,
-    "delta": 16,
+    "delta": 0,
     "rsl_vs_sector": 0.971,
     "last_5_ranks": [
       342
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 396
   },
   {
@@ -8565,13 +8565,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 343,
-    "delta": 83,
+    "delta": 0,
     "rsl_vs_sector": 1.0039,
     "last_5_ranks": [
       343
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 120
   },
   {
@@ -8590,7 +8590,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 344,
-    "delta": -26,
+    "delta": 0,
     "rsl_vs_sector": 1.0044,
     "last_5_ranks": [
       344
@@ -8615,13 +8615,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 345,
-    "delta": 16,
+    "delta": 0,
     "rsl_vs_sector": 0.9737,
     "last_5_ranks": [
       345
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 151
   },
   {
@@ -8640,13 +8640,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 346,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 1.0035,
     "last_5_ranks": [
       346
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 438
   },
   {
@@ -8665,7 +8665,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 347,
-    "delta": -45,
+    "delta": 0,
     "rsl_vs_sector": 1.0033,
     "last_5_ranks": [
       347
@@ -8690,7 +8690,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 348,
-    "delta": -35,
+    "delta": 0,
     "rsl_vs_sector": 1.0041,
     "last_5_ranks": [
       348
@@ -8715,7 +8715,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 349,
-    "delta": -13,
+    "delta": 0,
     "rsl_vs_sector": 1.0032,
     "last_5_ranks": [
       349
@@ -8740,13 +8740,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 350,
-    "delta": 21,
+    "delta": 0,
     "rsl_vs_sector": 1.0041,
     "last_5_ranks": [
       350
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 260
   },
   {
@@ -8765,13 +8765,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 351,
-    "delta": 35,
+    "delta": 0,
     "rsl_vs_sector": 0.9961,
     "last_5_ranks": [
       351
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 377
   },
   {
@@ -8790,13 +8790,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 352,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 0.9786,
     "last_5_ranks": [
       352
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 264
   },
   {
@@ -8815,13 +8815,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 353,
-    "delta": 11,
+    "delta": 0,
     "rsl_vs_sector": 1.0032,
     "last_5_ranks": [
       353
     ],
     "days_in_top50": 0,
-    "score": 2,
+    "score": 1,
     "rank_other": 128
   },
   {
@@ -8840,7 +8840,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 354,
-    "delta": -24,
+    "delta": 0,
     "rsl_vs_sector": 1.0026,
     "last_5_ranks": [
       354
@@ -8865,7 +8865,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 355,
-    "delta": -66,
+    "delta": 0,
     "rsl_vs_sector": 0.9719,
     "last_5_ranks": [
       355
@@ -8890,13 +8890,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 356,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 0.9465,
     "last_5_ranks": [
       356
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 50
   },
   {
@@ -8915,7 +8915,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 357,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 0.9774,
     "last_5_ranks": [
       357
@@ -8940,13 +8940,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 358,
-    "delta": 24,
+    "delta": 0,
     "rsl_vs_sector": 0.9739,
     "last_5_ranks": [
       358
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 439
   },
   {
@@ -8965,7 +8965,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 359,
-    "delta": -8,
+    "delta": 0,
     "rsl_vs_sector": 0.9772,
     "last_5_ranks": [
       359
@@ -8990,7 +8990,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 360,
-    "delta": -13,
+    "delta": 0,
     "rsl_vs_sector": 0.9737,
     "last_5_ranks": [
       360
@@ -9015,7 +9015,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 361,
-    "delta": -19,
+    "delta": 0,
     "rsl_vs_sector": 0.9938,
     "last_5_ranks": [
       361
@@ -9040,7 +9040,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 362,
-    "delta": -41,
+    "delta": 0,
     "rsl_vs_sector": 0.9707,
     "last_5_ranks": [
       362
@@ -9065,13 +9065,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 363,
-    "delta": 18,
+    "delta": 0,
     "rsl_vs_sector": 0.9451,
     "last_5_ranks": [
       363
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 172
   },
   {
@@ -9090,7 +9090,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 364,
-    "delta": -41,
+    "delta": 0,
     "rsl_vs_sector": 0.9729,
     "last_5_ranks": [
       364
@@ -9115,7 +9115,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 365,
-    "delta": -20,
+    "delta": 0,
     "rsl_vs_sector": 1.0007,
     "last_5_ranks": [
       365
@@ -9140,7 +9140,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 366,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.9929,
     "last_5_ranks": [
       366
@@ -9165,7 +9165,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 367,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 0.9926,
     "last_5_ranks": [
       367
@@ -9190,7 +9190,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 368,
-    "delta": -20,
+    "delta": 0,
     "rsl_vs_sector": 0.9592,
     "last_5_ranks": [
       368
@@ -9215,13 +9215,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 369,
-    "delta": 20,
+    "delta": 0,
     "rsl_vs_sector": 0.9687,
     "last_5_ranks": [
       369
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 298
   },
   {
@@ -9240,7 +9240,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 370,
-    "delta": -20,
+    "delta": 0,
     "rsl_vs_sector": 0.9994,
     "last_5_ranks": [
       370
@@ -9265,13 +9265,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 371,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 0.9683,
     "last_5_ranks": [
       371
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 222
   },
   {
@@ -9290,7 +9290,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 372,
-    "delta": -17,
+    "delta": 0,
     "rsl_vs_sector": 0.971,
     "last_5_ranks": [
       372
@@ -9315,7 +9315,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 373,
-    "delta": -36,
+    "delta": 0,
     "rsl_vs_sector": 0.9986,
     "last_5_ranks": [
       373
@@ -9340,13 +9340,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 374,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.9908,
     "last_5_ranks": [
       374
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 232
   },
   {
@@ -9365,7 +9365,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 375,
-    "delta": -18,
+    "delta": 0,
     "rsl_vs_sector": 0.9983,
     "last_5_ranks": [
       375
@@ -9390,13 +9390,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 376,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 0.9903,
     "last_5_ranks": [
       376
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 227
   },
   {
@@ -9415,7 +9415,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 377,
-    "delta": -9,
+    "delta": 0,
     "rsl_vs_sector": 0.9419,
     "last_5_ranks": [
       377
@@ -9440,13 +9440,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 378,
-    "delta": 41,
+    "delta": 0,
     "rsl_vs_sector": 0.9898,
     "last_5_ranks": [
       378
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 135
   },
   {
@@ -9465,7 +9465,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 379,
-    "delta": -60,
+    "delta": 0,
     "rsl_vs_sector": 0.969,
     "last_5_ranks": [
       379
@@ -9490,7 +9490,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 380,
-    "delta": -10,
+    "delta": 0,
     "rsl_vs_sector": 0.9893,
     "last_5_ranks": [
       380
@@ -9515,13 +9515,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 381,
-    "delta": 16,
+    "delta": 0,
     "rsl_vs_sector": 0.9688,
     "last_5_ranks": [
       381
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 87
   },
   {
@@ -9540,7 +9540,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 382,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 0.9889,
     "last_5_ranks": [
       382
@@ -9565,13 +9565,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 383,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 0.9965,
     "last_5_ranks": [
       383
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": "-"
   },
   {
@@ -9590,13 +9590,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 384,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.9715,
     "last_5_ranks": [
       384
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 311
   },
   {
@@ -9615,13 +9615,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 385,
-    "delta": 11,
+    "delta": 0,
     "rsl_vs_sector": 0.9883,
     "last_5_ranks": [
       385
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 180
   },
   {
@@ -9640,13 +9640,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 386,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 0.9623,
     "last_5_ranks": [
       386
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 386
   },
   {
@@ -9665,13 +9665,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 387,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 0.9944,
     "last_5_ranks": [
       387
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 273
   },
   {
@@ -9690,7 +9690,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 388,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 0.9702,
     "last_5_ranks": [
       388
@@ -9715,13 +9715,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 389,
-    "delta": 16,
+    "delta": 0,
     "rsl_vs_sector": 0.9669,
     "last_5_ranks": [
       389
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 126
   },
   {
@@ -9740,7 +9740,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 390,
-    "delta": -49,
+    "delta": 0,
     "rsl_vs_sector": 0.9642,
     "last_5_ranks": [
       390
@@ -9765,13 +9765,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 391,
-    "delta": 25,
+    "delta": 0,
     "rsl_vs_sector": 0.9938,
     "last_5_ranks": [
       391
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 163
   },
   {
@@ -9790,7 +9790,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 392,
-    "delta": -12,
+    "delta": 0,
     "rsl_vs_sector": 0.9871,
     "last_5_ranks": [
       392
@@ -9815,7 +9815,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 393,
-    "delta": -16,
+    "delta": 0,
     "rsl_vs_sector": 0.9946,
     "last_5_ranks": [
       393
@@ -9840,13 +9840,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 394,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 0.964,
     "last_5_ranks": [
       394
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 278
   },
   {
@@ -9865,13 +9865,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 395,
-    "delta": 61,
+    "delta": 0,
     "rsl_vs_sector": 0.9937,
     "last_5_ranks": [
       395
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 411
   },
   {
@@ -9890,7 +9890,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 396,
-    "delta": -18,
+    "delta": 0,
     "rsl_vs_sector": 0.9863,
     "last_5_ranks": [
       396
@@ -9915,13 +9915,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 397,
-    "delta": 17,
+    "delta": 0,
     "rsl_vs_sector": 0.986,
     "last_5_ranks": [
       397
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 452
   },
   {
@@ -9940,13 +9940,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 398,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 0.9629,
     "last_5_ranks": [
       398
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 74
   },
   {
@@ -9965,7 +9965,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 399,
-    "delta": -12,
+    "delta": 0,
     "rsl_vs_sector": 0.938,
     "last_5_ranks": [
       399
@@ -9990,13 +9990,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 400,
-    "delta": 83,
+    "delta": 0,
     "rsl_vs_sector": 0.9911,
     "last_5_ranks": [
       400
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 426
   },
   {
@@ -10015,7 +10015,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 401,
-    "delta": -27,
+    "delta": 0,
     "rsl_vs_sector": 0.991,
     "last_5_ranks": [
       401
@@ -10040,13 +10040,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 402,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 0.9842,
     "last_5_ranks": [
       402
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 353
   },
   {
@@ -10065,7 +10065,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 403,
-    "delta": -13,
+    "delta": 0,
     "rsl_vs_sector": 0.9668,
     "last_5_ranks": [
       403
@@ -10090,13 +10090,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 404,
-    "delta": 57,
+    "delta": 0,
     "rsl_vs_sector": 0.9838,
     "last_5_ranks": [
       404
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 437
   },
   {
@@ -10115,7 +10115,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 405,
-    "delta": -11,
+    "delta": 0,
     "rsl_vs_sector": 0.9908,
     "last_5_ranks": [
       405
@@ -10140,13 +10140,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 406,
-    "delta": 26,
+    "delta": 0,
     "rsl_vs_sector": 0.96,
     "last_5_ranks": [
       406
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 434
   },
   {
@@ -10165,13 +10165,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 407,
-    "delta": 16,
+    "delta": 0,
     "rsl_vs_sector": 0.9903,
     "last_5_ranks": [
       407
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 316
   },
   {
@@ -10190,13 +10190,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 408,
-    "delta": 34,
+    "delta": 0,
     "rsl_vs_sector": 0.9349,
     "last_5_ranks": [
       408
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 502
   },
   {
@@ -10215,13 +10215,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 409,
-    "delta": 40,
+    "delta": 0,
     "rsl_vs_sector": 0.9347,
     "last_5_ranks": [
       409
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 327
   },
   {
@@ -10240,13 +10240,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 410,
-    "delta": 31,
+    "delta": 0,
     "rsl_vs_sector": 0.9594,
     "last_5_ranks": [
       410
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 442
   },
   {
@@ -10265,7 +10265,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 411,
-    "delta": -13,
+    "delta": 0,
     "rsl_vs_sector": 0.962,
     "last_5_ranks": [
       411
@@ -10290,13 +10290,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 412,
-    "delta": 23,
+    "delta": 0,
     "rsl_vs_sector": 0.9339,
     "last_5_ranks": [
       412
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 374
   },
   {
@@ -10315,7 +10315,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 413,
-    "delta": -14,
+    "delta": 0,
     "rsl_vs_sector": 0.9813,
     "last_5_ranks": [
       413
@@ -10340,7 +10340,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 414,
-    "delta": -8,
+    "delta": 0,
     "rsl_vs_sector": 0.9884,
     "last_5_ranks": [
       414
@@ -10365,7 +10365,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 415,
-    "delta": -14,
+    "delta": 0,
     "rsl_vs_sector": 0.9599,
     "last_5_ranks": [
       415
@@ -10390,13 +10390,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 416,
-    "delta": 28,
+    "delta": 0,
     "rsl_vs_sector": 0.9868,
     "last_5_ranks": [
       416
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 453
   },
   {
@@ -10415,13 +10415,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 417,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 0.9318,
     "last_5_ranks": [
       417
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 480
   },
   {
@@ -10440,7 +10440,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 418,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 0.9861,
     "last_5_ranks": [
       418
@@ -10465,7 +10465,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 419,
-    "delta": -27,
+    "delta": 0,
     "rsl_vs_sector": 0.9853,
     "last_5_ranks": [
       419
@@ -10490,7 +10490,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 420,
-    "delta": -25,
+    "delta": 0,
     "rsl_vs_sector": 0.9555,
     "last_5_ranks": [
       420
@@ -10515,7 +10515,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 421,
-    "delta": -107,
+    "delta": 0,
     "rsl_vs_sector": 0.9307,
     "last_5_ranks": [
       421
@@ -10540,7 +10540,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 422,
-    "delta": -13,
+    "delta": 0,
     "rsl_vs_sector": 0.9453,
     "last_5_ranks": [
       422
@@ -10565,7 +10565,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 423,
-    "delta": -11,
+    "delta": 0,
     "rsl_vs_sector": 0.9847,
     "last_5_ranks": [
       423
@@ -10590,13 +10590,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 424,
-    "delta": 39,
+    "delta": 0,
     "rsl_vs_sector": 0.9841,
     "last_5_ranks": [
       424
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 401
   },
   {
@@ -10615,7 +10615,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 425,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 0.9766,
     "last_5_ranks": [
       425
@@ -10640,7 +10640,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 426,
-    "delta": -19,
+    "delta": 0,
     "rsl_vs_sector": 0.9564,
     "last_5_ranks": [
       426
@@ -10665,7 +10665,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 427,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 0.9831,
     "last_5_ranks": [
       427
@@ -10690,13 +10690,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 428,
-    "delta": 38,
+    "delta": 0,
     "rsl_vs_sector": 0.9288,
     "last_5_ranks": [
       428
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 441
   },
   {
@@ -10715,7 +10715,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 429,
-    "delta": -11,
+    "delta": 0,
     "rsl_vs_sector": 0.9534,
     "last_5_ranks": [
       429
@@ -10740,13 +10740,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 430,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.976,
     "last_5_ranks": [
       430
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 357
   },
   {
@@ -10765,7 +10765,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 431,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.9823,
     "last_5_ranks": [
       431
@@ -10790,13 +10790,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 432,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 0.9546,
     "last_5_ranks": [
       432
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 347
   },
   {
@@ -10815,13 +10815,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 433,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 0.9809,
     "last_5_ranks": [
       433
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 443
   },
   {
@@ -10840,7 +10840,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 434,
-    "delta": -9,
+    "delta": 0,
     "rsl_vs_sector": 0.9808,
     "last_5_ranks": [
       434
@@ -10865,13 +10865,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 435,
-    "delta": 11,
+    "delta": 0,
     "rsl_vs_sector": 0.9814,
     "last_5_ranks": [
       435
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 256
   },
   {
@@ -10890,7 +10890,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 436,
-    "delta": -33,
+    "delta": 0,
     "rsl_vs_sector": 0.9515,
     "last_5_ranks": [
       436
@@ -10915,13 +10915,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 437,
-    "delta": 40,
+    "delta": 0,
     "rsl_vs_sector": 0.9805,
     "last_5_ranks": [
       437
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 293
   },
   {
@@ -10940,7 +10940,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 438,
-    "delta": -11,
+    "delta": 0,
     "rsl_vs_sector": 0.9261,
     "last_5_ranks": [
       438
@@ -10965,7 +10965,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 439,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 0.973,
     "last_5_ranks": [
       439
@@ -10990,7 +10990,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 440,
-    "delta": -12,
+    "delta": 0,
     "rsl_vs_sector": 0.98,
     "last_5_ranks": [
       440
@@ -11015,7 +11015,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 441,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 0.9798,
     "last_5_ranks": [
       441
@@ -11040,13 +11040,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 442,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 0.9721,
     "last_5_ranks": [
       442
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 418
   },
   {
@@ -11065,7 +11065,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 443,
-    "delta": -10,
+    "delta": 0,
     "rsl_vs_sector": 0.9784,
     "last_5_ranks": [
       443
@@ -11090,7 +11090,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 444,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 0.949,
     "last_5_ranks": [
       444
@@ -11115,7 +11115,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 445,
-    "delta": -32,
+    "delta": 0,
     "rsl_vs_sector": 0.9781,
     "last_5_ranks": [
       445
@@ -11140,7 +11140,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 446,
-    "delta": -17,
+    "delta": 0,
     "rsl_vs_sector": 0.9716,
     "last_5_ranks": [
       446
@@ -11165,13 +11165,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 447,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.9715,
     "last_5_ranks": [
       447
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 350
   },
   {
@@ -11190,13 +11190,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 448,
-    "delta": 21,
+    "delta": 0,
     "rsl_vs_sector": 0.9783,
     "last_5_ranks": [
       448
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 102
   },
   {
@@ -11215,13 +11215,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 449,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.9773,
     "last_5_ranks": [
       449
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 454
   },
   {
@@ -11240,13 +11240,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 450,
-    "delta": 17,
+    "delta": 0,
     "rsl_vs_sector": 0.9706,
     "last_5_ranks": [
       450
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 407
   },
   {
@@ -11265,7 +11265,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 451,
-    "delta": -34,
+    "delta": 0,
     "rsl_vs_sector": 0.9776,
     "last_5_ranks": [
       451
@@ -11290,13 +11290,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 452,
-    "delta": 12,
+    "delta": 0,
     "rsl_vs_sector": 0.9774,
     "last_5_ranks": [
       452
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 271
   },
   {
@@ -11315,7 +11315,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 453,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.9499,
     "last_5_ranks": [
       453
@@ -11340,7 +11340,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 454,
-    "delta": -30,
+    "delta": 0,
     "rsl_vs_sector": 0.9763,
     "last_5_ranks": [
       454
@@ -11365,7 +11365,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 455,
-    "delta": -83,
+    "delta": 0,
     "rsl_vs_sector": 0.9227,
     "last_5_ranks": [
       455
@@ -11390,7 +11390,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 456,
-    "delta": -46,
+    "delta": 0,
     "rsl_vs_sector": 0.9373,
     "last_5_ranks": [
       456
@@ -11415,7 +11415,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 457,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.9438,
     "last_5_ranks": [
       457
@@ -11440,13 +11440,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 458,
-    "delta": 20,
+    "delta": 0,
     "rsl_vs_sector": 0.975,
     "last_5_ranks": [
       458
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 364
   },
   {
@@ -11490,7 +11490,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 460,
-    "delta": -23,
+    "delta": 0,
     "rsl_vs_sector": 0.9449,
     "last_5_ranks": [
       460
@@ -11515,7 +11515,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 461,
-    "delta": -46,
+    "delta": 0,
     "rsl_vs_sector": 0.974,
     "last_5_ranks": [
       461
@@ -11540,13 +11540,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 462,
-    "delta": 26,
+    "delta": 0,
     "rsl_vs_sector": 0.9672,
     "last_5_ranks": [
       462
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 461
   },
   {
@@ -11565,13 +11565,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 463,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 0.9199,
     "last_5_ranks": [
       463
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 496
   },
   {
@@ -11590,13 +11590,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 464,
-    "delta": 17,
+    "delta": 0,
     "rsl_vs_sector": 0.9661,
     "last_5_ranks": [
       464
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 262
   },
   {
@@ -11615,7 +11615,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 465,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 0.966,
     "last_5_ranks": [
       465
@@ -11640,13 +11640,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 466,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 0.9639,
     "last_5_ranks": [
       466
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 414
   },
   {
@@ -11665,7 +11665,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 467,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.9636,
     "last_5_ranks": [
       467
@@ -11690,7 +11690,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 468,
-    "delta": -10,
+    "delta": 0,
     "rsl_vs_sector": 0.9437,
     "last_5_ranks": [
       468
@@ -11715,7 +11715,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 469,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.9707,
     "last_5_ranks": [
       469
@@ -11740,7 +11740,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 470,
-    "delta": -130,
+    "delta": 0,
     "rsl_vs_sector": 0.9159,
     "last_5_ranks": [
       470
@@ -11765,13 +11765,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 471,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 0.9399,
     "last_5_ranks": [
       471
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 307
   },
   {
@@ -11790,7 +11790,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 472,
-    "delta": -10,
+    "delta": 0,
     "rsl_vs_sector": 0.9614,
     "last_5_ranks": [
       472
@@ -11815,13 +11815,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 473,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 0.9613,
     "last_5_ranks": [
       473
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 429
   },
   {
@@ -11840,7 +11840,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 474,
-    "delta": -66,
+    "delta": 0,
     "rsl_vs_sector": 0.9684,
     "last_5_ranks": [
       474
@@ -11865,7 +11865,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 475,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 0.9598,
     "last_5_ranks": [
       475
@@ -11890,7 +11890,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 476,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 0.9597,
     "last_5_ranks": [
       476
@@ -11915,7 +11915,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 477,
-    "delta": -32,
+    "delta": 0,
     "rsl_vs_sector": 0.8833,
     "last_5_ranks": [
       477
@@ -11940,13 +11940,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 478,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 0.9573,
     "last_5_ranks": [
       478
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 447
   },
   {
@@ -11965,13 +11965,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 479,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.9362,
     "last_5_ranks": [
       479
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 399
   },
   {
@@ -11990,7 +11990,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 480,
-    "delta": -33,
+    "delta": 0,
     "rsl_vs_sector": 0.9632,
     "last_5_ranks": [
       480
@@ -12015,13 +12015,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 481,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 0.9073,
     "last_5_ranks": [
       481
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 495
   },
   {
@@ -12040,13 +12040,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 482,
-    "delta": 5,
+    "delta": 0,
     "rsl_vs_sector": 0.9528,
     "last_5_ranks": [
       482
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 237
   },
   {
@@ -12065,7 +12065,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 483,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 0.9578,
     "last_5_ranks": [
       483
@@ -12090,13 +12090,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 484,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 0.9512,
     "last_5_ranks": [
       484
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 329
   },
   {
@@ -12115,7 +12115,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 485,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 0.9563,
     "last_5_ranks": [
       485
@@ -12140,7 +12140,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 486,
-    "delta": -29,
+    "delta": 0,
     "rsl_vs_sector": 0.9551,
     "last_5_ranks": [
       486
@@ -12165,13 +12165,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 487,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 0.9533,
     "last_5_ranks": [
       487
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 428
   },
   {
@@ -12190,7 +12190,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 488,
-    "delta": -35,
+    "delta": 0,
     "rsl_vs_sector": 0.9505,
     "last_5_ranks": [
       488
@@ -12215,13 +12215,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 489,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.9491,
     "last_5_ranks": [
       489
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 425
   },
   {
@@ -12240,7 +12240,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 490,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.9197,
     "last_5_ranks": [
       490
@@ -12265,7 +12265,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 491,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 0.8914,
     "last_5_ranks": [
       491
@@ -12290,7 +12290,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 492,
-    "delta": -8,
+    "delta": 0,
     "rsl_vs_sector": 0.8892,
     "last_5_ranks": [
       492
@@ -12315,13 +12315,13 @@
     "ivr": null,
     "ivp": null,
     "rank": 493,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 0.8871,
     "last_5_ranks": [
       493
     ],
     "days_in_top50": 0,
-    "score": 1,
+    "score": 0,
     "rank_other": 388
   },
   {
@@ -12365,7 +12365,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 495,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 0.8841,
     "last_5_ranks": [
       495
@@ -12390,7 +12390,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 496,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.9302,
     "last_5_ranks": [
       496

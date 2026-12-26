@@ -8,9 +8,9 @@
     "pct_1d": -0.5,
     "pct_1w": 3.64,
     "pct_1m": 10.33,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 101503213568,
+    "revenue": 2524999936,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -56,9 +56,9 @@
     "pct_1d": 0.88,
     "pct_1w": 7.5,
     "pct_1m": 41.92,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 411279949824,
+    "revenue": 12451000320,
+    "exp_count": 16,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -152,9 +152,9 @@
     "pct_1d": -0.26,
     "pct_1w": 8.32,
     "pct_1m": 16.33,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 40324124672,
+    "revenue": 3164999936,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -176,19 +176,19 @@
     "pct_1d": 0.52,
     "pct_1w": -1.01,
     "pct_1m": 7.43,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 34654363648,
+    "revenue": 7256142848,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 8,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 1.2899,
     "last_5_weekly_ranks": [
       8
     ],
-    "score": 4,
+    "score": 3,
     "rank_other": 226
   },
   {
@@ -200,14 +200,14 @@
     "pct_1d": 0.59,
     "pct_1w": 2.52,
     "pct_1m": 6.32,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 108569559040,
+    "revenue": 16896199680,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 9,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.1837,
     "last_5_weekly_ranks": [
       9
@@ -224,9 +224,9 @@
     "pct_1d": 1.37,
     "pct_1w": 12.63,
     "pct_1m": 52.56,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 148514226176,
+    "revenue": 7880900096,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -255,12 +255,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 11,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 1.2855,
     "last_5_weekly_ranks": [
       11
     ],
-    "score": 4,
+    "score": 3,
     "rank_other": 61
   },
   {
@@ -272,14 +272,14 @@
     "pct_1d": 0.99,
     "pct_1w": 7.83,
     "pct_1m": 12.1,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 232753217536,
+    "revenue": 102343999488,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 12,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.158,
     "last_5_weekly_ranks": [
       12
@@ -303,12 +303,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 13,
-    "delta": 5,
+    "delta": 0,
     "rsl_vs_sector": 1.2769,
     "last_5_weekly_ranks": [
       13
     ],
-    "score": 4,
+    "score": 3,
     "rank_other": 5
   },
   {
@@ -320,14 +320,14 @@
     "pct_1d": 1.06,
     "pct_1w": 3.57,
     "pct_1m": 2.82,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 57682575360,
+    "revenue": 4662220800,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 14,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.1445,
     "last_5_weekly_ranks": [
       14
@@ -344,14 +344,14 @@
     "pct_1d": 0.16,
     "pct_1w": 6.86,
     "pct_1m": 29.15,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 501561032704,
+    "revenue": 7288260096,
+    "exp_count": 18,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 15,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 1.2726,
     "last_5_weekly_ranks": [
       15
@@ -375,12 +375,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 16,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 1.1372,
     "last_5_weekly_ranks": [
       16
     ],
-    "score": 4,
+    "score": 3,
     "rank_other": 83
   },
   {
@@ -392,14 +392,14 @@
     "pct_1d": 0.26,
     "pct_1w": 0.13,
     "pct_1m": 0.48,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 21471518720,
+    "revenue": 2733431040,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 17,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 1.2502,
     "last_5_weekly_ranks": [
       17
@@ -423,7 +423,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 18,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 1.233,
     "last_5_weekly_ranks": [
       18
@@ -447,12 +447,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 19,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.2371,
     "last_5_weekly_ranks": [
       19
     ],
-    "score": 4,
+    "score": 3,
     "rank_other": 4
   },
   {
@@ -464,14 +464,14 @@
     "pct_1d": 0.73,
     "pct_1w": 2.84,
     "pct_1m": 7.55,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 94025408512,
+    "revenue": 12602999808,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 20,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.2336,
     "last_5_weekly_ranks": [
       20
@@ -488,19 +488,19 @@
     "pct_1d": 1.42,
     "pct_1w": 7.84,
     "pct_1m": 20.29,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 42821369856,
+    "revenue": 5542104064,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 21,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 1.1084,
     "last_5_weekly_ranks": [
       21
     ],
-    "score": 4,
+    "score": 3,
     "rank_other": 29
   },
   {
@@ -512,19 +512,19 @@
     "pct_1d": 1.83,
     "pct_1w": 6.39,
     "pct_1m": 9.58,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 19471321088,
+    "revenue": 5228000256,
+    "exp_count": 8,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 22,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 1.218,
     "last_5_weekly_ranks": [
       22
     ],
-    "score": 4,
+    "score": 3,
     "rank_other": 92
   },
   {
@@ -543,12 +543,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 23,
-    "delta": 5,
+    "delta": 0,
     "rsl_vs_sector": 1.1414,
     "last_5_weekly_ranks": [
       23
     ],
-    "score": 4,
+    "score": 3,
     "rank_other": 49
   },
   {
@@ -560,14 +560,14 @@
     "pct_1d": 0.76,
     "pct_1w": 4.22,
     "pct_1m": 8.47,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 63881760768,
+    "revenue": 5779999744,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 24,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.2,
     "last_5_weekly_ranks": [
       24
@@ -584,9 +584,9 @@
     "pct_1d": 1.19,
     "pct_1w": 6.57,
     "pct_1m": 7.17,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 107677810688,
+    "revenue": 78701002752,
+    "exp_count": 8,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -615,7 +615,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 26,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 1.178,
     "last_5_weekly_ranks": [
       26
@@ -632,19 +632,19 @@
     "pct_1d": 1.59,
     "pct_1w": 5.06,
     "pct_1m": 20.76,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 268915228672,
+    "revenue": 69868003328,
+    "exp_count": 17,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 27,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 1.2062,
     "last_5_weekly_ranks": [
       27
     ],
-    "score": 4,
+    "score": 3,
     "rank_other": 39
   },
   {
@@ -656,14 +656,14 @@
     "pct_1d": 0.59,
     "pct_1w": 6.01,
     "pct_1m": 1.46,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 126177968128,
+    "revenue": 418790014976,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 28,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 1.0841,
     "last_5_weekly_ranks": [
       28
@@ -687,7 +687,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 29,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 1.1587,
     "last_5_weekly_ranks": [
       29
@@ -704,19 +704,19 @@
     "pct_1d": 1.85,
     "pct_1w": 8.25,
     "pct_1m": 13.66,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 42098855936,
+    "revenue": 17959000064,
+    "exp_count": 13,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 30,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 1.0823,
     "last_5_weekly_ranks": [
       30
     ],
-    "score": 4,
+    "score": 3,
     "rank_other": 44
   },
   {
@@ -728,14 +728,14 @@
     "pct_1d": 1.74,
     "pct_1w": 8.56,
     "pct_1m": 13.15,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 27910598656,
+    "revenue": 17959000064,
+    "exp_count": 3,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 31,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.0806,
     "last_5_weekly_ranks": [
       31
@@ -752,14 +752,14 @@
     "pct_1d": 0.41,
     "pct_1w": -0.16,
     "pct_1m": 1.37,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 30959122432,
+    "revenue": 14594499584,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 32,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 1.0741,
     "last_5_weekly_ranks": [
       32
@@ -776,19 +776,19 @@
     "pct_1d": 1.51,
     "pct_1w": 5.61,
     "pct_1m": 7.35,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 834106097664,
+    "revenue": 45902999552,
+    "exp_count": 16,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 33,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 1.1817,
     "last_5_weekly_ranks": [
       33
     ],
-    "score": 4,
+    "score": 3,
     "rank_other": 102
   },
   {
@@ -800,19 +800,19 @@
     "pct_1d": 1.28,
     "pct_1w": 5.69,
     "pct_1m": 7.92,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 30710589440,
+    "revenue": 1731800064,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 34,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 1.1939,
     "last_5_weekly_ranks": [
       34
     ],
-    "score": 4,
+    "score": 3,
     "rank_other": 93
   },
   {
@@ -831,7 +831,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 35,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.072,
     "last_5_weekly_ranks": [
       35
@@ -848,19 +848,19 @@
     "pct_1d": 0.88,
     "pct_1w": 3.12,
     "pct_1m": 3.02,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 31605370880,
+    "revenue": 41082000,
+    "exp_count": 9,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 36,
-    "delta": 26,
+    "delta": 0,
     "rsl_vs_sector": 1.0719,
     "last_5_weekly_ranks": [
       36
     ],
-    "score": 4,
+    "score": 3,
     "rank_other": 271
   },
   {
@@ -872,14 +872,14 @@
     "pct_1d": 0.46,
     "pct_1w": 0.61,
     "pct_1m": 3.51,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 17700325376,
+    "revenue": 2941761024,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 37,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 1.0714,
     "last_5_weekly_ranks": [
       37
@@ -903,12 +903,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 38,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 1.1597,
     "last_5_weekly_ranks": [
       38
     ],
-    "score": 4,
+    "score": 3,
     "rank_other": 91
   },
   {
@@ -920,19 +920,19 @@
     "pct_1d": 1.8,
     "pct_1w": 6.15,
     "pct_1m": 5.88,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 597182513152,
+    "revenue": 36288000000,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 39,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 1.1769,
     "last_5_weekly_ranks": [
       39
     ],
-    "score": 4,
+    "score": 3,
     "rank_other": 127
   },
   {
@@ -951,12 +951,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 40,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 1.1762,
     "last_5_weekly_ranks": [
       40
     ],
-    "score": 4,
+    "score": 3,
     "rank_other": 136
   },
   {
@@ -975,7 +975,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 41,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 1.176,
     "last_5_weekly_ranks": [
       41
@@ -992,14 +992,14 @@
     "pct_1d": 0.91,
     "pct_1w": 4.7,
     "pct_1m": 25.03,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 1883668611072,
+    "revenue": 241605001216,
+    "exp_count": 19,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 42,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 1.0712,
     "last_5_weekly_ranks": [
       42
@@ -1023,12 +1023,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 43,
-    "delta": 5,
+    "delta": 0,
     "rsl_vs_sector": 1.118,
     "last_5_weekly_ranks": [
       43
     ],
-    "score": 4,
+    "score": 3,
     "rank_other": 50
   },
   {
@@ -1047,12 +1047,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 44,
-    "delta": 11,
+    "delta": 0,
     "rsl_vs_sector": 1.1877,
     "last_5_weekly_ranks": [
       44
     ],
-    "score": 4,
+    "score": 3,
     "rank_other": 45
   },
   {
@@ -1064,14 +1064,14 @@
     "pct_1d": 0.9,
     "pct_1w": 4.55,
     "pct_1m": 4.31,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 101645172736,
+    "revenue": 10912000000,
+    "exp_count": 13,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 45,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 1.1745,
     "last_5_weekly_ranks": [
       45
@@ -1088,14 +1088,14 @@
     "pct_1d": 1.18,
     "pct_1w": 2.28,
     "pct_1m": 4.77,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 269835599872,
+    "revenue": 47351001088,
+    "exp_count": 13,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 46,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 1.0647,
     "last_5_weekly_ranks": [
       46
@@ -1119,7 +1119,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 47,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 1.1838,
     "last_5_weekly_ranks": [
       47
@@ -1136,14 +1136,14 @@
     "pct_1d": 1.14,
     "pct_1w": 2.18,
     "pct_1m": -1.17,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 28605636608,
+    "revenue": 5800999936,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 48,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.1415,
     "last_5_weekly_ranks": [
       48
@@ -1167,12 +1167,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 49,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 1.139,
     "last_5_weekly_ranks": [
       49
     ],
-    "score": 4,
+    "score": 3,
     "rank_other": 191
   },
   {
@@ -1184,9 +1184,9 @@
     "pct_1d": 1.02,
     "pct_1w": 2.31,
     "pct_1m": -0.79,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 16271585280,
+    "revenue": 2481344000,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -1215,7 +1215,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 51,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 1.0603,
     "last_5_weekly_ranks": [
       51
@@ -1232,14 +1232,14 @@
     "pct_1d": 1.82,
     "pct_1w": 2.96,
     "pct_1m": 9.75,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 44384702464,
+    "revenue": 11832000512,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 52,
-    "delta": -15,
+    "delta": 0,
     "rsl_vs_sector": 1.1647,
     "last_5_weekly_ranks": [
       52
@@ -1256,14 +1256,14 @@
     "pct_1d": 0.78,
     "pct_1w": 2.67,
     "pct_1m": 2.33,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 409065553920,
+    "revenue": 87921999872,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 53,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.1138,
     "last_5_weekly_ranks": [
       53
@@ -1280,19 +1280,19 @@
     "pct_1d": 0.86,
     "pct_1w": 0.35,
     "pct_1m": 5.18,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 47778611200,
+    "revenue": 5610286080,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 54,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.0551,
     "last_5_weekly_ranks": [
       54
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 151
   },
   {
@@ -1304,19 +1304,19 @@
     "pct_1d": 2.87,
     "pct_1w": 13.66,
     "pct_1m": 19.08,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 29178697728,
+    "revenue": 60527001600,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 55,
-    "delta": 19,
+    "delta": 0,
     "rsl_vs_sector": 1.1729,
     "last_5_weekly_ranks": [
       55
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 31
   },
   {
@@ -1328,19 +1328,19 @@
     "pct_1d": 1.31,
     "pct_1w": 8.51,
     "pct_1m": 8.22,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 11418001408,
+    "revenue": 18352594944,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 56,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 1.0542,
     "last_5_weekly_ranks": [
       56
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 46
   },
   {
@@ -1359,12 +1359,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 57,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 1.056,
     "last_5_weekly_ranks": [
       57
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 81
   },
   {
@@ -1383,7 +1383,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 58,
-    "delta": -15,
+    "delta": 0,
     "rsl_vs_sector": 1.1091,
     "last_5_weekly_ranks": [
       58
@@ -1407,7 +1407,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 59,
-    "delta": -8,
+    "delta": 0,
     "rsl_vs_sector": 1.0521,
     "last_5_weekly_ranks": [
       59
@@ -1431,7 +1431,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 60,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 1.0519,
     "last_5_weekly_ranks": [
       60
@@ -1455,7 +1455,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 61,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.1388,
     "last_5_weekly_ranks": [
       61
@@ -1472,19 +1472,19 @@
     "pct_1d": 6.41,
     "pct_1w": 5.26,
     "pct_1m": 20.77,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 14130810880,
+    "revenue": 4619158016,
+    "exp_count": 11,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 62,
-    "delta": 76,
+    "delta": 0,
     "rsl_vs_sector": 1.1275,
     "last_5_weekly_ranks": [
       62
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 27
   },
   {
@@ -1503,7 +1503,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 63,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 1.1375,
     "last_5_weekly_ranks": [
       63
@@ -1527,7 +1527,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 64,
-    "delta": -11,
+    "delta": 0,
     "rsl_vs_sector": 1.05,
     "last_5_weekly_ranks": [
       64
@@ -1551,7 +1551,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 65,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.1253,
     "last_5_weekly_ranks": [
       65
@@ -1568,14 +1568,14 @@
     "pct_1d": 1.21,
     "pct_1w": 4.2,
     "pct_1m": 0.53,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 101897961472,
+    "revenue": 28458999808,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 66,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.1523,
     "last_5_weekly_ranks": [
       66
@@ -1592,14 +1592,14 @@
     "pct_1d": 0.27,
     "pct_1w": -0.04,
     "pct_1m": 2.11,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 29838272512,
+    "revenue": 11841000448,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 67,
-    "delta": -8,
+    "delta": 0,
     "rsl_vs_sector": 1.0465,
     "last_5_weekly_ranks": [
       67
@@ -1616,14 +1616,14 @@
     "pct_1d": 1.4,
     "pct_1w": 5.16,
     "pct_1m": 5.88,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 27639308288,
+    "revenue": 3176699904,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 68,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 1.1224,
     "last_5_weekly_ranks": [
       68
@@ -1640,14 +1640,14 @@
     "pct_1d": 1.3,
     "pct_1w": 1.93,
     "pct_1m": -0.67,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 33664907264,
+    "revenue": 4198469888,
+    "exp_count": 7,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 69,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.0413,
     "last_5_weekly_ranks": [
       69
@@ -1664,19 +1664,19 @@
     "pct_1d": 1.3,
     "pct_1w": 2.66,
     "pct_1m": -1.35,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 40318889984,
+    "revenue": 150340993024,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 70,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.0957,
     "last_5_weekly_ranks": [
       70
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 236
   },
   {
@@ -1688,19 +1688,19 @@
     "pct_1d": 1.52,
     "pct_1w": 4.86,
     "pct_1m": 8.84,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 195734437888,
+    "revenue": 13793300480,
+    "exp_count": 10,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 71,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 1.0867,
     "last_5_weekly_ranks": [
       71
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 70
   },
   {
@@ -1719,7 +1719,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 72,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 1.1534,
     "last_5_weekly_ranks": [
       72
@@ -1743,12 +1743,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 73,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 1.1222,
     "last_5_weekly_ranks": [
       73
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 244
   },
   {
@@ -1767,7 +1767,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 74,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.1101,
     "last_5_weekly_ranks": [
       74
@@ -1784,14 +1784,14 @@
     "pct_1d": 0.68,
     "pct_1w": 7.23,
     "pct_1m": 7.14,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 144329392128,
+    "revenue": 79116001280,
+    "exp_count": 13,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 75,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 1.1092,
     "last_5_weekly_ranks": [
       75
@@ -1815,7 +1815,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 76,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 1.0338,
     "last_5_weekly_ranks": [
       76
@@ -1832,9 +1832,9 @@
     "pct_1d": 0.92,
     "pct_1w": 2.18,
     "pct_1m": 1.25,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 21986764800,
+    "revenue": 56419000320,
+    "exp_count": 10,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -1856,19 +1856,19 @@
     "pct_1d": 1.93,
     "pct_1w": 7.48,
     "pct_1m": 3.23,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 24897331200,
+    "revenue": 24757000192,
+    "exp_count": 9,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 78,
-    "delta": 14,
+    "delta": 0,
     "rsl_vs_sector": 1.0355,
     "last_5_weekly_ranks": [
       78
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 188
   },
   {
@@ -1887,12 +1887,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 79,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 1.0323,
     "last_5_weekly_ranks": [
       79
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 113
   },
   {
@@ -1904,19 +1904,19 @@
     "pct_1d": 1.6,
     "pct_1w": 3.94,
     "pct_1m": 2.58,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 32800391168,
+    "revenue": 10273999872,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 80,
-    "delta": 9,
+    "delta": 0,
     "rsl_vs_sector": 1.1347,
     "last_5_weekly_ranks": [
       80
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 186
   },
   {
@@ -1935,12 +1935,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 81,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 1.1342,
     "last_5_weekly_ranks": [
       81
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 232
   },
   {
@@ -1959,7 +1959,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 82,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 1.1332,
     "last_5_weekly_ranks": [
       82
@@ -1976,9 +1976,9 @@
     "pct_1d": 0.85,
     "pct_1w": 5.82,
     "pct_1m": 8.76,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 212576452608,
+    "revenue": 139386994688,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -2000,19 +2000,19 @@
     "pct_1d": 1.72,
     "pct_1w": 5.89,
     "pct_1m": 11.78,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 67882274816,
+    "revenue": 18188900352,
+    "exp_count": 8,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 84,
-    "delta": 16,
+    "delta": 0,
     "rsl_vs_sector": 1.1132,
     "last_5_weekly_ranks": [
       84
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 78
   },
   {
@@ -2024,19 +2024,19 @@
     "pct_1d": 1.54,
     "pct_1w": 8.42,
     "pct_1m": 10.55,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 12695843840,
+    "revenue": 13530000384,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 85,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 1.1022,
     "last_5_weekly_ranks": [
       85
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 75
   },
   {
@@ -2055,7 +2055,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 86,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.1429,
     "last_5_weekly_ranks": [
       86
@@ -2072,14 +2072,14 @@
     "pct_1d": 0.72,
     "pct_1w": 3.78,
     "pct_1m": -3.5,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 36003733504,
+    "revenue": 21636999168,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 87,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.0274,
     "last_5_weekly_ranks": [
       87
@@ -2096,19 +2096,19 @@
     "pct_1d": 1.6,
     "pct_1w": 2.89,
     "pct_1m": 9.79,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 45595217920,
+    "revenue": 17311000576,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 88,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 1.0262,
     "last_5_weekly_ranks": [
       88
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 71
   },
   {
@@ -2127,7 +2127,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 89,
-    "delta": -20,
+    "delta": 0,
     "rsl_vs_sector": 1.1411,
     "last_5_weekly_ranks": [
       89
@@ -2151,12 +2151,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 90,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 1.0997,
     "last_5_weekly_ranks": [
       90
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 180
   },
   {
@@ -2168,19 +2168,19 @@
     "pct_1d": 1.23,
     "pct_1w": 1.51,
     "pct_1m": -5.11,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 44777340928,
+    "revenue": 8434599936,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 91,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.1401,
     "last_5_weekly_ranks": [
       91
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 459
   },
   {
@@ -2199,7 +2199,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 92,
-    "delta": -16,
+    "delta": 0,
     "rsl_vs_sector": 1.0274,
     "last_5_weekly_ranks": [
       92
@@ -2223,7 +2223,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 93,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 1.0856,
     "last_5_weekly_ranks": [
       93
@@ -2240,19 +2240,19 @@
     "pct_1d": 1.63,
     "pct_1w": 3.73,
     "pct_1m": 3.18,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 46764572672,
+    "revenue": 3432358912,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 94,
-    "delta": 14,
+    "delta": 0,
     "rsl_vs_sector": 1.1252,
     "last_5_weekly_ranks": [
       94
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 202
   },
   {
@@ -2264,19 +2264,19 @@
     "pct_1d": 1.01,
     "pct_1w": 5.47,
     "pct_1m": 3.88,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 98029666304,
+    "revenue": 91367997440,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 95,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.0964,
     "last_5_weekly_ranks": [
       95
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 165
   },
   {
@@ -2288,14 +2288,14 @@
     "pct_1d": 0.14,
     "pct_1w": 3.63,
     "pct_1m": 9.12,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 17034120192,
+    "revenue": 17795000320,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 96,
-    "delta": -14,
+    "delta": 0,
     "rsl_vs_sector": 1.0949,
     "last_5_weekly_ranks": [
       96
@@ -2312,19 +2312,19 @@
     "pct_1d": 1.17,
     "pct_1w": 9.96,
     "pct_1m": 11.6,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 77328179200,
+    "revenue": 186952007680,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 97,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 1.1045,
     "last_5_weekly_ranks": [
       97
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 37
   },
   {
@@ -2336,19 +2336,19 @@
     "pct_1d": 1.65,
     "pct_1w": 8.09,
     "pct_1m": 26.49,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 40297336832,
+    "revenue": 7985999872,
+    "exp_count": 8,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 98,
-    "delta": 15,
+    "delta": 0,
     "rsl_vs_sector": 1.134,
     "last_5_weekly_ranks": [
       98
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 12
   },
   {
@@ -2360,19 +2360,19 @@
     "pct_1d": 0.82,
     "pct_1w": 4.99,
     "pct_1m": 7.55,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 46550069248,
+    "revenue": 27878426624,
+    "exp_count": 17,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 99,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.0214,
     "last_5_weekly_ranks": [
       99
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 111
   },
   {
@@ -2384,14 +2384,14 @@
     "pct_1d": 0.31,
     "pct_1w": -0.1,
     "pct_1m": -1.36,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 22447585280,
+    "revenue": 14726899712,
+    "exp_count": 8,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 100,
-    "delta": -12,
+    "delta": 0,
     "rsl_vs_sector": 1.0186,
     "last_5_weekly_ranks": [
       100
@@ -2408,19 +2408,19 @@
     "pct_1d": 1.74,
     "pct_1w": 7.18,
     "pct_1m": 3.54,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 34272768000,
+    "revenue": 9493999616,
+    "exp_count": 10,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 101,
-    "delta": 18,
+    "delta": 0,
     "rsl_vs_sector": 1.0178,
     "last_5_weekly_ranks": [
       101
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 132
   },
   {
@@ -2439,12 +2439,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 102,
-    "delta": 22,
+    "delta": 0,
     "rsl_vs_sector": 1.0719,
     "last_5_weekly_ranks": [
       102
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 448
   },
   {
@@ -2456,14 +2456,14 @@
     "pct_1d": 0.76,
     "pct_1w": 2.11,
     "pct_1m": -2.73,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 24509812736,
+    "revenue": 6165799936,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 103,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.0169,
     "last_5_weekly_ranks": [
       103
@@ -2480,19 +2480,19 @@
     "pct_1d": 1.3,
     "pct_1w": 2.41,
     "pct_1m": 1.39,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 45035266048,
+    "revenue": 8796999680,
+    "exp_count": 9,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 104,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 1.1013,
     "last_5_weekly_ranks": [
       104
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 239
   },
   {
@@ -2511,7 +2511,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 105,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 1.0714,
     "last_5_weekly_ranks": [
       105
@@ -2535,12 +2535,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 106,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 1.0632,
     "last_5_weekly_ranks": [
       106
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 228
   },
   {
@@ -2552,14 +2552,14 @@
     "pct_1d": 0.84,
     "pct_1w": 5.67,
     "pct_1m": -7.92,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 202584506368,
+    "revenue": 30987999232,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 107,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 1.0152,
     "last_5_weekly_ranks": [
       107
@@ -2576,14 +2576,14 @@
     "pct_1d": 0.57,
     "pct_1w": 2.39,
     "pct_1m": -2.17,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 20180142080,
+    "revenue": 8570399744,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 108,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 1.0147,
     "last_5_weekly_ranks": [
       108
@@ -2607,7 +2607,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 109,
-    "delta": -30,
+    "delta": 0,
     "rsl_vs_sector": 1.0684,
     "last_5_weekly_ranks": [
       109
@@ -2631,7 +2631,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 110,
-    "delta": -20,
+    "delta": 0,
     "rsl_vs_sector": 1.0971,
     "last_5_weekly_ranks": [
       110
@@ -2648,9 +2648,9 @@
     "pct_1d": 0.77,
     "pct_1w": 2.63,
     "pct_1m": 2.97,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 202581393408,
+    "revenue": 27782000640,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -2672,19 +2672,19 @@
     "pct_1d": 0.82,
     "pct_1w": 3.14,
     "pct_1m": -1.47,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 75684675584,
+    "revenue": 17237999616,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 112,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 1.0849,
     "last_5_weekly_ranks": [
       112
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 290
   },
   {
@@ -2696,14 +2696,14 @@
     "pct_1d": 0.61,
     "pct_1w": 8.68,
     "pct_1m": 11.19,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 62030606336,
+    "revenue": 38828998656,
+    "exp_count": 10,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 113,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 1.1369,
     "last_5_weekly_ranks": [
       113
@@ -2720,14 +2720,14 @@
     "pct_1d": 0.07,
     "pct_1w": -6.62,
     "pct_1m": -4.2,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 15039424512,
+    "revenue": 5181000192,
+    "exp_count": 10,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 114,
-    "delta": -15,
+    "delta": 0,
     "rsl_vs_sector": 1.0949,
     "last_5_weekly_ranks": [
       114
@@ -2751,12 +2751,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 115,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 1.009,
     "last_5_weekly_ranks": [
       115
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 237
   },
   {
@@ -2768,14 +2768,14 @@
     "pct_1d": -0.99,
     "pct_1w": -6.8,
     "pct_1m": 20.59,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 69995249664,
+    "revenue": 3738391040,
+    "exp_count": 11,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 116,
-    "delta": -29,
+    "delta": 0,
     "rsl_vs_sector": 1.1211,
     "last_5_weekly_ranks": [
       116
@@ -2792,14 +2792,14 @@
     "pct_1d": 0.3,
     "pct_1w": 3.56,
     "pct_1m": 3.51,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 136296480768,
+    "revenue": 16293000192,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 117,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 1.1085,
     "last_5_weekly_ranks": [
       117
@@ -2816,14 +2816,14 @@
     "pct_1d": 0.63,
     "pct_1w": 6.5,
     "pct_1m": 6.17,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 82715631616,
+    "revenue": 43591000064,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 118,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.0801,
     "last_5_weekly_ranks": [
       118
@@ -2847,7 +2847,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 119,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.0789,
     "last_5_weekly_ranks": [
       119
@@ -2864,19 +2864,19 @@
     "pct_1d": 3.31,
     "pct_1w": 2.32,
     "pct_1m": -7.4,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 18943496192,
+    "revenue": 15942134784,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 120,
-    "delta": 36,
+    "delta": 0,
     "rsl_vs_sector": 1.0888,
     "last_5_weekly_ranks": [
       120
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 343
   },
   {
@@ -2888,14 +2888,14 @@
     "pct_1d": -0.09,
     "pct_1w": -1.25,
     "pct_1m": -4.45,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 25714843648,
+    "revenue": 13179385856,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 121,
-    "delta": -15,
+    "delta": 0,
     "rsl_vs_sector": 1.0888,
     "last_5_weekly_ranks": [
       121
@@ -2912,14 +2912,14 @@
     "pct_1d": 0.28,
     "pct_1w": 1.61,
     "pct_1m": 8.26,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 52258123776,
+    "revenue": 154185007104,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 122,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 1.005,
     "last_5_weekly_ranks": [
       122
@@ -2936,14 +2936,14 @@
     "pct_1d": 0.52,
     "pct_1w": 6.84,
     "pct_1m": 0.88,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 151927013376,
+    "revenue": 11578000384,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 123,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 1.0043,
     "last_5_weekly_ranks": [
       123
@@ -2960,14 +2960,14 @@
     "pct_1d": 0.47,
     "pct_1w": 3.71,
     "pct_1m": 14.96,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 70873440256,
+    "revenue": 10556999680,
+    "exp_count": 7,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 124,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 1.0757,
     "last_5_weekly_ranks": [
       124
@@ -2991,12 +2991,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 125,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.0754,
     "last_5_weekly_ranks": [
       125
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 224
   },
   {
@@ -3008,19 +3008,19 @@
     "pct_1d": 1.55,
     "pct_1w": 1.87,
     "pct_1m": -4.1,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 1202336563200,
+    "revenue": 86461997056,
+    "exp_count": 16,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 126,
-    "delta": 9,
+    "delta": 0,
     "rsl_vs_sector": 1.002,
     "last_5_weekly_ranks": [
       126
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 389
   },
   {
@@ -3039,7 +3039,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 127,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.0549,
     "last_5_weekly_ranks": [
       127
@@ -3056,19 +3056,19 @@
     "pct_1d": 1.1,
     "pct_1w": 3.82,
     "pct_1m": -5.56,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 987512373248,
+    "revenue": 745178988544,
+    "exp_count": 13,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 128,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 1.0541,
     "last_5_weekly_ranks": [
       128
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 353
   },
   {
@@ -3087,7 +3087,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 129,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 1.0832,
     "last_5_weekly_ranks": [
       129
@@ -3104,14 +3104,14 @@
     "pct_1d": -0.82,
     "pct_1w": -1.92,
     "pct_1m": 12.19,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 67429212160,
+    "revenue": 13797999616,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 130,
-    "delta": -20,
+    "delta": 0,
     "rsl_vs_sector": 1.1115,
     "last_5_weekly_ranks": [
       130
@@ -3176,14 +3176,14 @@
     "pct_1d": 0.58,
     "pct_1w": 2.58,
     "pct_1m": -0.09,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 34209208320,
+    "revenue": 5732675072,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 133,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 0.9976,
     "last_5_weekly_ranks": [
       133
@@ -3207,7 +3207,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 134,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 1.0795,
     "last_5_weekly_ranks": [
       134
@@ -3231,12 +3231,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 135,
-    "delta": 26,
+    "delta": 0,
     "rsl_vs_sector": 1.0945,
     "last_5_weekly_ranks": [
       135
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 378
   },
   {
@@ -3248,19 +3248,19 @@
     "pct_1d": 1.14,
     "pct_1w": 8.52,
     "pct_1m": 13.23,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 372130709504,
+    "revenue": 52576002048,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 136,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 1.0647,
     "last_5_weekly_ranks": [
       136
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 52
   },
   {
@@ -3296,19 +3296,19 @@
     "pct_1d": 1.43,
     "pct_1w": 7.14,
     "pct_1m": 9.59,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 75875983360,
+    "revenue": 18343999488,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 138,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 1.0744,
     "last_5_weekly_ranks": [
       138
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 80
   },
   {
@@ -3327,12 +3327,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 139,
-    "delta": 9,
+    "delta": 0,
     "rsl_vs_sector": 1.0908,
     "last_5_weekly_ranks": [
       139
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 314
   },
   {
@@ -3344,19 +3344,19 @@
     "pct_1d": 1.86,
     "pct_1w": 4.66,
     "pct_1m": 11.59,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 20109699072,
+    "revenue": 2852218112,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 140,
-    "delta": 22,
+    "delta": 0,
     "rsl_vs_sector": 1.0367,
     "last_5_weekly_ranks": [
       140
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 60
   },
   {
@@ -3375,7 +3375,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 141,
-    "delta": -21,
+    "delta": 0,
     "rsl_vs_sector": 1.0433,
     "last_5_weekly_ranks": [
       141
@@ -3392,14 +3392,14 @@
     "pct_1d": 0.77,
     "pct_1w": 3.38,
     "pct_1m": 0.28,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 44934942720,
+    "revenue": 3600297984,
+    "exp_count": 9,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 142,
-    "delta": -9,
+    "delta": 0,
     "rsl_vs_sector": 0.9887,
     "last_5_weekly_ranks": [
       142
@@ -3416,19 +3416,19 @@
     "pct_1d": 1.05,
     "pct_1w": 3.24,
     "pct_1m": -0.22,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 38775033856,
+    "revenue": 10323999744,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 143,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 1.0477,
     "last_5_weekly_ranks": [
       143
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 274
   },
   {
@@ -3440,19 +3440,19 @@
     "pct_1d": 1.1,
     "pct_1w": 1.31,
     "pct_1m": -3.07,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 103890149376,
+    "revenue": 7581000192,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 144,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 1.0695,
     "last_5_weekly_ranks": [
       144
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 427
   },
   {
@@ -3471,12 +3471,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 145,
-    "delta": 9,
+    "delta": 0,
     "rsl_vs_sector": 1.0462,
     "last_5_weekly_ranks": [
       145
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 312
   },
   {
@@ -3488,19 +3488,19 @@
     "pct_1d": 1.95,
     "pct_1w": 4.06,
     "pct_1m": 7.44,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 14051295232,
+    "revenue": 1750148992,
+    "exp_count": 3,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 146,
-    "delta": 25,
+    "delta": 0,
     "rsl_vs_sector": 1.0315,
     "last_5_weekly_ranks": [
       146
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 87
   },
   {
@@ -3512,14 +3512,14 @@
     "pct_1d": 0.41,
     "pct_1w": 5.36,
     "pct_1m": 7.74,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 40255201280,
+    "revenue": 7210999808,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 147,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 1.1082,
     "last_5_weekly_ranks": [
       147
@@ -3543,7 +3543,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 148,
-    "delta": -12,
+    "delta": 0,
     "rsl_vs_sector": 0.9854,
     "last_5_weekly_ranks": [
       148
@@ -3560,19 +3560,19 @@
     "pct_1d": 1.72,
     "pct_1w": 3.71,
     "pct_1m": 6.31,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 53244153856,
+    "revenue": 3504992000,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 149,
-    "delta": 20,
+    "delta": 0,
     "rsl_vs_sector": 1.0305,
     "last_5_weekly_ranks": [
       149
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 101
   },
   {
@@ -3591,7 +3591,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 150,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 1.0834,
     "last_5_weekly_ranks": [
       150
@@ -3608,19 +3608,19 @@
     "pct_1d": 0.57,
     "pct_1w": 2.23,
     "pct_1m": -0.99,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 19361771520,
+    "revenue": 4396199936,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 151,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 1.0557,
     "last_5_weekly_ranks": [
       151
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 345
   },
   {
@@ -3632,19 +3632,19 @@
     "pct_1d": 1.1,
     "pct_1w": 2.69,
     "pct_1m": -0.92,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 96036782080,
+    "revenue": 26069999616,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 152,
-    "delta": 5,
+    "delta": 0,
     "rsl_vs_sector": 1.0556,
     "last_5_weekly_ranks": [
       152
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 294
   },
   {
@@ -3656,14 +3656,14 @@
     "pct_1d": -0.13,
     "pct_1w": 4.65,
     "pct_1m": 2.3,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 1555489226752,
+    "revenue": 103569997824,
+    "exp_count": 18,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 153,
-    "delta": -14,
+    "delta": 0,
     "rsl_vs_sector": 1.0656,
     "last_5_weekly_ranks": [
       153
@@ -3687,7 +3687,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 154,
-    "delta": -24,
+    "delta": 0,
     "rsl_vs_sector": 1.036,
     "last_5_weekly_ranks": [
       154
@@ -3711,7 +3711,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 155,
-    "delta": -10,
+    "delta": 0,
     "rsl_vs_sector": 1.0421,
     "last_5_weekly_ranks": [
       155
@@ -3735,7 +3735,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 156,
-    "delta": -15,
+    "delta": 0,
     "rsl_vs_sector": 1.0532,
     "last_5_weekly_ranks": [
       156
@@ -3752,19 +3752,19 @@
     "pct_1d": 0.95,
     "pct_1w": 7.52,
     "pct_1m": 8.22,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 285244751872,
+    "revenue": 95986999296,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 157,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 1.0532,
     "last_5_weekly_ranks": [
       157
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 98
   },
   {
@@ -3776,19 +3776,19 @@
     "pct_1d": 1.71,
     "pct_1w": 4.95,
     "pct_1m": -0.7,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 13896187904,
+    "revenue": 9109999616,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 158,
-    "delta": 18,
+    "delta": 0,
     "rsl_vs_sector": 1.0346,
     "last_5_weekly_ranks": [
       158
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 320
   },
   {
@@ -3807,7 +3807,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 159,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 1.0627,
     "last_5_weekly_ranks": [
       159
@@ -3824,14 +3824,14 @@
     "pct_1d": 2.25,
     "pct_1w": 6.4,
     "pct_1m": 2.82,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 11968245760,
+    "revenue": 5180599808,
+    "exp_count": 11,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 160,
-    "delta": -20,
+    "delta": 0,
     "rsl_vs_sector": 1.0908,
     "last_5_weekly_ranks": [
       160
@@ -3848,19 +3848,19 @@
     "pct_1d": 0.22,
     "pct_1w": 3.24,
     "pct_1m": 2.99,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 32799129600,
+    "revenue": 8052100096,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 161,
-    "delta": 12,
+    "delta": 0,
     "rsl_vs_sector": 1.0515,
     "last_5_weekly_ranks": [
       161
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 256
   },
   {
@@ -3872,14 +3872,14 @@
     "pct_1d": 0.48,
     "pct_1w": 2.28,
     "pct_1m": 2.51,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 67092164608,
+    "revenue": 19369000960,
+    "exp_count": 11,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 162,
-    "delta": -9,
+    "delta": 0,
     "rsl_vs_sector": 1.0515,
     "last_5_weekly_ranks": [
       162
@@ -3896,19 +3896,19 @@
     "pct_1d": 1.52,
     "pct_1w": 1.93,
     "pct_1m": -1.89,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 79496355840,
+    "revenue": 5178999808,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 163,
-    "delta": 18,
+    "delta": 0,
     "rsl_vs_sector": 1.0614,
     "last_5_weekly_ranks": [
       163
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 391
   },
   {
@@ -3920,14 +3920,14 @@
     "pct_1d": 0.7,
     "pct_1w": 6.28,
     "pct_1m": 10.65,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 70542188544,
+    "revenue": 17496000512,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 164,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.0499,
     "last_5_weekly_ranks": [
       164
@@ -3944,14 +3944,14 @@
     "pct_1d": 0.36,
     "pct_1w": 0.62,
     "pct_1m": 13.8,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 35191799808,
+    "revenue": 4538999808,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 165,
-    "delta": -16,
+    "delta": 0,
     "rsl_vs_sector": 0.9786,
     "last_5_weekly_ranks": [
       165
@@ -3968,14 +3968,14 @@
     "pct_1d": 0.42,
     "pct_1w": 4.71,
     "pct_1m": 6.69,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 98614190080,
+    "revenue": 168192000000,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 166,
-    "delta": -16,
+    "delta": 0,
     "rsl_vs_sector": 1.0587,
     "last_5_weekly_ranks": [
       166
@@ -3999,7 +3999,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 167,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 1.0298,
     "last_5_weekly_ranks": [
       167
@@ -4016,19 +4016,19 @@
     "pct_1d": 1.15,
     "pct_1w": 6.05,
     "pct_1m": 4.3,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 74414227456,
+    "revenue": 37743001600,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 168,
-    "delta": 9,
+    "delta": 0,
     "rsl_vs_sector": 1.0479,
     "last_5_weekly_ranks": [
       168
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 150
   },
   {
@@ -4040,14 +4040,14 @@
     "pct_1d": 0.84,
     "pct_1w": 4.61,
     "pct_1m": -5.76,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 15192293376,
+    "revenue": 15223300096,
+    "exp_count": 8,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 169,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 1.0476,
     "last_5_weekly_ranks": [
       169
@@ -4064,19 +4064,19 @@
     "pct_1d": 1.02,
     "pct_1w": 5.21,
     "pct_1m": 5.58,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 63176134656,
+    "revenue": 19885000704,
+    "exp_count": 9,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 170,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.0863,
     "last_5_weekly_ranks": [
       170
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 120
   },
   {
@@ -4095,12 +4095,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 171,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 0.9787,
     "last_5_weekly_ranks": [
       171
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 63
   },
   {
@@ -4119,12 +4119,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 172,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 1.0853,
     "last_5_weekly_ranks": [
       172
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 363
   },
   {
@@ -4136,19 +4136,19 @@
     "pct_1d": 1.78,
     "pct_1w": 7.17,
     "pct_1m": 11.92,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 59829747712,
+    "revenue": 43186999296,
+    "exp_count": 10,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 173,
-    "delta": 21,
+    "delta": 0,
     "rsl_vs_sector": 1.0563,
     "last_5_weekly_ranks": [
       173
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 72
   },
   {
@@ -4160,19 +4160,19 @@
     "pct_1d": 1.64,
     "pct_1w": 4.17,
     "pct_1m": 2.35,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 15335211008,
+    "revenue": 8162999808,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 174,
-    "delta": 28,
+    "delta": 0,
     "rsl_vs_sector": 0.9748,
     "last_5_weekly_ranks": [
       174
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 125
   },
   {
@@ -4184,14 +4184,14 @@
     "pct_1d": -0.16,
     "pct_1w": 1.15,
     "pct_1m": 7.89,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 8473632768,
+    "revenue": 10162927616,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 175,
-    "delta": -10,
+    "delta": 0,
     "rsl_vs_sector": 1.0554,
     "last_5_weekly_ranks": [
       175
@@ -4215,12 +4215,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 176,
-    "delta": 41,
+    "delta": 0,
     "rsl_vs_sector": 1.0194,
     "last_5_weekly_ranks": [
       176
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 283
   },
   {
@@ -4232,14 +4232,14 @@
     "pct_1d": 0.43,
     "pct_1w": 1.26,
     "pct_1m": -2.3,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 82766200832,
+    "revenue": 19135000576,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 177,
-    "delta": -10,
+    "delta": 0,
     "rsl_vs_sector": 1.0547,
     "last_5_weekly_ranks": [
       177
@@ -4256,19 +4256,19 @@
     "pct_1d": 1.33,
     "pct_1w": 6.31,
     "pct_1m": 14.19,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 93527646208,
+    "revenue": 12677000192,
+    "exp_count": 13,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 178,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 1.0543,
     "last_5_weekly_ranks": [
       178
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 58
   },
   {
@@ -4280,14 +4280,14 @@
     "pct_1d": 0.57,
     "pct_1w": 6.13,
     "pct_1m": 8.47,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 103041703936,
+    "revenue": 56519999488,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 179,
-    "delta": -11,
+    "delta": 0,
     "rsl_vs_sector": 1.0441,
     "last_5_weekly_ranks": [
       179
@@ -4311,12 +4311,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 180,
-    "delta": 5,
+    "delta": 0,
     "rsl_vs_sector": 1.0712,
     "last_5_weekly_ranks": [
       180
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 385
   },
   {
@@ -4328,14 +4328,14 @@
     "pct_1d": 0.97,
     "pct_1w": 5.43,
     "pct_1m": -3.93,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 23904552960,
+    "revenue": 11493521408,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 181,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 1.0699,
     "last_5_weekly_ranks": [
       181
@@ -4359,12 +4359,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 182,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 1.0299,
     "last_5_weekly_ranks": [
       182
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 310
   },
   {
@@ -4376,14 +4376,14 @@
     "pct_1d": 0.45,
     "pct_1w": 1.2,
     "pct_1m": -0.51,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 61131440128,
+    "revenue": 5043446784,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 183,
-    "delta": -9,
+    "delta": 0,
     "rsl_vs_sector": 1.016,
     "last_5_weekly_ranks": [
       183
@@ -4407,12 +4407,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 184,
-    "delta": 20,
+    "delta": 0,
     "rsl_vs_sector": 1.0683,
     "last_5_weekly_ranks": [
       184
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 204
   },
   {
@@ -4431,12 +4431,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 185,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 1.0681,
     "last_5_weekly_ranks": [
       185
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 257
   },
   {
@@ -4448,19 +4448,19 @@
     "pct_1d": 0.97,
     "pct_1w": 5.89,
     "pct_1m": 1.58,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 18486009856,
+    "revenue": 3987582976,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 186,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 1.041,
     "last_5_weekly_ranks": [
       186
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 160
   },
   {
@@ -4472,19 +4472,19 @@
     "pct_1d": 1.19,
     "pct_1w": 4.44,
     "pct_1m": -3.45,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 27811672064,
+    "revenue": 14866676736,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 187,
-    "delta": 5,
+    "delta": 0,
     "rsl_vs_sector": 1.0679,
     "last_5_weekly_ranks": [
       187
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 330
   },
   {
@@ -4496,14 +4496,14 @@
     "pct_1d": 0.45,
     "pct_1w": 2.35,
     "pct_1m": 13.26,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 100629733376,
+    "revenue": 37288607744,
+    "exp_count": 9,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 188,
-    "delta": -9,
+    "delta": 0,
     "rsl_vs_sector": 1.0404,
     "last_5_weekly_ranks": [
       188
@@ -4527,7 +4527,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 189,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 1.0785,
     "last_5_weekly_ranks": [
       189
@@ -4544,14 +4544,14 @@
     "pct_1d": 0.99,
     "pct_1w": 1.72,
     "pct_1m": -1.18,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 115600031744,
+    "revenue": 37944999936,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 190,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 0.9695,
     "last_5_weekly_ranks": [
       190
@@ -4568,19 +4568,19 @@
     "pct_1d": 1.6,
     "pct_1w": 4.0,
     "pct_1m": 0.54,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 193413840896,
+    "revenue": 98241003520,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 191,
-    "delta": 17,
+    "delta": 0,
     "rsl_vs_sector": 1.0218,
     "last_5_weekly_ranks": [
       191
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 183
   },
   {
@@ -4599,12 +4599,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 192,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 1.0142,
     "last_5_weekly_ranks": [
       192
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 82
   },
   {
@@ -4616,14 +4616,14 @@
     "pct_1d": -0.4,
     "pct_1w": 1.33,
     "pct_1m": 7.23,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 30717798400,
+    "revenue": 6519799808,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 193,
-    "delta": -34,
+    "delta": 0,
     "rsl_vs_sector": 1.0779,
     "last_5_weekly_ranks": [
       193
@@ -4640,19 +4640,19 @@
     "pct_1d": 0.98,
     "pct_1w": 3.21,
     "pct_1m": 0.57,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 36737306624,
+    "revenue": 8008900096,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 194,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 1.0888,
     "last_5_weekly_ranks": [
       194
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 255
   },
   {
@@ -4664,19 +4664,19 @@
     "pct_1d": 1.5,
     "pct_1w": 3.89,
     "pct_1m": 6.84,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 49249005568,
+    "revenue": 6741898240,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 195,
-    "delta": 14,
+    "delta": 0,
     "rsl_vs_sector": 1.0127,
     "last_5_weekly_ranks": [
       195
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 103
   },
   {
@@ -4688,14 +4688,14 @@
     "pct_1d": 0.58,
     "pct_1w": 1.74,
     "pct_1m": -5.04,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 123093917696,
+    "revenue": 92374999040,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 196,
-    "delta": -9,
+    "delta": 0,
     "rsl_vs_sector": 1.0467,
     "last_5_weekly_ranks": [
       196
@@ -4712,19 +4712,19 @@
     "pct_1d": 1.25,
     "pct_1w": 2.31,
     "pct_1m": -1.34,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 26719188992,
+    "revenue": 3396699904,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 197,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 0.9662,
     "last_5_weekly_ranks": [
       197
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 192
   },
   {
@@ -4743,7 +4743,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 198,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 1.0359,
     "last_5_weekly_ranks": [
       198
@@ -4760,19 +4760,19 @@
     "pct_1d": 1.31,
     "pct_1w": 2.06,
     "pct_1m": -2.21,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 133044551680,
+    "revenue": 91699003392,
+    "exp_count": 13,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 199,
-    "delta": 11,
+    "delta": 0,
     "rsl_vs_sector": 1.0627,
     "last_5_weekly_ranks": [
       199
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 273
   },
   {
@@ -4791,12 +4791,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 200,
-    "delta": 5,
+    "delta": 0,
     "rsl_vs_sector": 0.9654,
     "last_5_weekly_ranks": [
       200
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 164
   },
   {
@@ -4815,7 +4815,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 201,
-    "delta": -15,
+    "delta": 0,
     "rsl_vs_sector": 1.0174,
     "last_5_weekly_ranks": [
       201
@@ -4832,14 +4832,14 @@
     "pct_1d": -0.0,
     "pct_1w": 0.97,
     "pct_1m": 13.64,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 268365201408,
+    "revenue": 20765999104,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 202,
-    "delta": -22,
+    "delta": 0,
     "rsl_vs_sector": 1.0737,
     "last_5_weekly_ranks": [
       202
@@ -4856,14 +4856,14 @@
     "pct_1d": 0.76,
     "pct_1w": 2.12,
     "pct_1m": -1.83,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 16638795776,
+    "revenue": 2197420032,
+    "exp_count": 3,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 203,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 1.0086,
     "last_5_weekly_ranks": [
       203
@@ -4880,14 +4880,14 @@
     "pct_1d": -0.48,
     "pct_1w": 5.19,
     "pct_1m": 12.58,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 101937831936,
+    "revenue": 146528993280,
+    "exp_count": 13,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 204,
-    "delta": -40,
+    "delta": 0,
     "rsl_vs_sector": 1.0435,
     "last_5_weekly_ranks": [
       204
@@ -4911,12 +4911,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 205,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 0.9635,
     "last_5_weekly_ranks": [
       205
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 86
   },
   {
@@ -4928,19 +4928,19 @@
     "pct_1d": 1.55,
     "pct_1w": 5.91,
     "pct_1m": 3.57,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 15239133184,
+    "revenue": 3064825088,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 206,
-    "delta": 17,
+    "delta": 0,
     "rsl_vs_sector": 1.0075,
     "last_5_weekly_ranks": [
       206
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 117
   },
   {
@@ -4952,19 +4952,19 @@
     "pct_1d": 1.2,
     "pct_1w": 1.8,
     "pct_1m": -6.59,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 10628212736,
+    "revenue": 3966200064,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 207,
-    "delta": 11,
+    "delta": 0,
     "rsl_vs_sector": 1.0327,
     "last_5_weekly_ranks": [
       207
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 444
   },
   {
@@ -4983,7 +4983,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 208,
-    "delta": -10,
+    "delta": 0,
     "rsl_vs_sector": 1.0424,
     "last_5_weekly_ranks": [
       208
@@ -5000,19 +5000,19 @@
     "pct_1d": 1.2,
     "pct_1w": 3.78,
     "pct_1m": 0.26,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 121603063808,
+    "revenue": 37910601728,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 209,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 1.0422,
     "last_5_weekly_ranks": [
       209
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 293
   },
   {
@@ -5031,12 +5031,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 210,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 1.0587,
     "last_5_weekly_ranks": [
       210
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 223
   },
   {
@@ -5048,14 +5048,14 @@
     "pct_1d": 0.41,
     "pct_1w": -0.32,
     "pct_1m": -3.1,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 18421997568,
+    "revenue": 3959600128,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 211,
-    "delta": -12,
+    "delta": 0,
     "rsl_vs_sector": 1.0692,
     "last_5_weekly_ranks": [
       211
@@ -5072,14 +5072,14 @@
     "pct_1d": 0.55,
     "pct_1w": 9.94,
     "pct_1m": 23.4,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 50481569792,
+    "revenue": 20587999232,
+    "exp_count": 16,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 212,
-    "delta": -9,
+    "delta": 0,
     "rsl_vs_sector": 1.0192,
     "last_5_weekly_ranks": [
       212
@@ -5096,19 +5096,19 @@
     "pct_1d": 1.02,
     "pct_1w": 2.92,
     "pct_1m": 0.29,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 109882949632,
+    "revenue": 31199000576,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 213,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 1.0185,
     "last_5_weekly_ranks": [
       213
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 277
   },
   {
@@ -5120,14 +5120,14 @@
     "pct_1d": 0.59,
     "pct_1w": 2.46,
     "pct_1m": 2.26,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 18096791552,
+    "revenue": 3076099072,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 214,
-    "delta": -8,
+    "delta": 0,
     "rsl_vs_sector": 1.03,
     "last_5_weekly_ranks": [
       214
@@ -5144,19 +5144,19 @@
     "pct_1d": 1.33,
     "pct_1w": 5.4,
     "pct_1m": 2.03,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 47488733184,
+    "revenue": 34294999040,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 215,
-    "delta": 25,
+    "delta": 0,
     "rsl_vs_sector": 1.0568,
     "last_5_weekly_ranks": [
       215
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 233
   },
   {
@@ -5175,7 +5175,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 216,
-    "delta": -21,
+    "delta": 0,
     "rsl_vs_sector": 1.0392,
     "last_5_weekly_ranks": [
       216
@@ -5192,19 +5192,19 @@
     "pct_1d": 1.53,
     "pct_1w": 4.59,
     "pct_1m": 1.69,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 55054970880,
+    "revenue": 7886612992,
+    "exp_count": 7,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 217,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 1.0385,
     "last_5_weekly_ranks": [
       217
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 196
   },
   {
@@ -5216,14 +5216,14 @@
     "pct_1d": 0.12,
     "pct_1w": 6.5,
     "pct_1m": 6.95,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 51158650880,
+    "revenue": 23332999168,
+    "exp_count": 13,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 218,
-    "delta": -18,
+    "delta": 0,
     "rsl_vs_sector": 1.0283,
     "last_5_weekly_ranks": [
       218
@@ -5247,12 +5247,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 219,
-    "delta": 5,
+    "delta": 0,
     "rsl_vs_sector": 1.0777,
     "last_5_weekly_ranks": [
       219
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 307
   },
   {
@@ -5264,19 +5264,19 @@
     "pct_1d": 1.03,
     "pct_1w": 3.43,
     "pct_1m": -0.74,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 51491168256,
+    "revenue": 14872999936,
+    "exp_count": 8,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 220,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.0163,
     "last_5_weekly_ranks": [
       220
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 269
   },
   {
@@ -5288,14 +5288,14 @@
     "pct_1d": 0.56,
     "pct_1w": 0.76,
     "pct_1m": -1.73,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 84647813120,
+    "revenue": 7153709056,
+    "exp_count": 10,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 221,
-    "delta": -10,
+    "delta": 0,
     "rsl_vs_sector": 1.0027,
     "last_5_weekly_ranks": [
       221
@@ -5312,14 +5312,14 @@
     "pct_1d": 1.0,
     "pct_1w": 2.19,
     "pct_1m": -2.67,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 17118162944,
+    "revenue": 15776850944,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 222,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.027,
     "last_5_weekly_ranks": [
       222
@@ -5343,7 +5343,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 223,
-    "delta": -9,
+    "delta": 0,
     "rsl_vs_sector": 1.0536,
     "last_5_weekly_ranks": [
       223
@@ -5360,14 +5360,14 @@
     "pct_1d": 0.74,
     "pct_1w": 2.24,
     "pct_1m": -3.42,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 79105196032,
+    "revenue": 48921001984,
+    "exp_count": 9,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 224,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 1.0518,
     "last_5_weekly_ranks": [
       224
@@ -5384,14 +5384,14 @@
     "pct_1d": 0.22,
     "pct_1w": 1.2,
     "pct_1m": -4.1,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 46841663488,
+    "revenue": 32227201024,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 225,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 1.0214,
     "last_5_weekly_ranks": [
       225
@@ -5408,14 +5408,14 @@
     "pct_1d": -1.52,
     "pct_1w": -3.21,
     "pct_1m": -10.29,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 71510622208,
+    "revenue": 109501997056,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 226,
-    "delta": -56,
+    "delta": 0,
     "rsl_vs_sector": 1.0033,
     "last_5_weekly_ranks": [
       226
@@ -5439,12 +5439,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 227,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.0474,
     "last_5_weekly_ranks": [
       227
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 376
   },
   {
@@ -5456,9 +5456,9 @@
     "pct_1d": 0.75,
     "pct_1w": 3.92,
     "pct_1m": 1.77,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 37677797376,
+    "revenue": 12337000448,
+    "exp_count": 3,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -5480,19 +5480,19 @@
     "pct_1d": 3.31,
     "pct_1w": 3.37,
     "pct_1m": 6.74,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 13362575360,
+    "revenue": 3848499968,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 229,
-    "delta": 54,
+    "delta": 0,
     "rsl_vs_sector": 1.0564,
     "last_5_weekly_ranks": [
       229
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 66
   },
   {
@@ -5504,14 +5504,14 @@
     "pct_1d": 0.75,
     "pct_1w": 1.92,
     "pct_1m": -6.68,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 47696617472,
+    "revenue": 23128000512,
+    "exp_count": 10,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 230,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 1.0008,
     "last_5_weekly_ranks": [
       230
@@ -5528,19 +5528,19 @@
     "pct_1d": 0.9,
     "pct_1w": 3.7,
     "pct_1m": 18.5,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 99351494656,
+    "revenue": 9731000320,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 231,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 1.0172,
     "last_5_weekly_ranks": [
       231
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 38
   },
   {
@@ -5576,14 +5576,14 @@
     "pct_1d": 0.74,
     "pct_1w": 3.07,
     "pct_1m": -1.63,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 83789987840,
+    "revenue": 24912099328,
+    "exp_count": 8,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 233,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 1.0651,
     "last_5_weekly_ranks": [
       233
@@ -5600,14 +5600,14 @@
     "pct_1d": 0.81,
     "pct_1w": 2.62,
     "pct_1m": -3.66,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 25840883712,
+    "revenue": 16691999744,
+    "exp_count": 10,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 234,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 1.0649,
     "last_5_weekly_ranks": [
       234
@@ -5624,19 +5624,19 @@
     "pct_1d": 0.98,
     "pct_1w": 2.03,
     "pct_1m": -4.66,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 80874414080,
+    "revenue": 39898001408,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 235,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 0.998,
     "last_5_weekly_ranks": [
       235
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 414
   },
   {
@@ -5655,12 +5655,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 236,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 1.003,
     "last_5_weekly_ranks": [
       236
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 252
   },
   {
@@ -5679,12 +5679,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 237,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 1.0401,
     "last_5_weekly_ranks": [
       237
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 482
   },
   {
@@ -5696,14 +5696,14 @@
     "pct_1d": 0.46,
     "pct_1w": 2.8,
     "pct_1m": 3.76,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 48801964032,
+    "revenue": 12213999616,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 238,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 1.0134,
     "last_5_weekly_ranks": [
       238
@@ -5720,9 +5720,9 @@
     "pct_1d": 0.7,
     "pct_1w": 3.25,
     "pct_1m": -1.36,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 233329328128,
+    "revenue": 36238000128,
+    "exp_count": 10,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -5751,7 +5751,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 240,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 1.0001,
     "last_5_weekly_ranks": [
       240
@@ -5775,12 +5775,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 241,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 1.0,
     "last_5_weekly_ranks": [
       241
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 339
   },
   {
@@ -5799,12 +5799,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 242,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 0.9999,
     "last_5_weekly_ranks": [
       242
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 337
   },
   {
@@ -5823,12 +5823,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 243,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 1.0209,
     "last_5_weekly_ranks": [
       243
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 264
   },
   {
@@ -5847,12 +5847,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 244,
-    "delta": 12,
+    "delta": 0,
     "rsl_vs_sector": 0.9994,
     "last_5_weekly_ranks": [
       244
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 334
   },
   {
@@ -5864,19 +5864,19 @@
     "pct_1d": 2.01,
     "pct_1w": 10.49,
     "pct_1m": 4.07,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 183137632256,
+    "revenue": 93815996416,
+    "exp_count": 16,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 245,
-    "delta": 25,
+    "delta": 0,
     "rsl_vs_sector": 0.9449,
     "last_5_weekly_ranks": [
       245
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 108
   },
   {
@@ -5895,12 +5895,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 246,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 0.9992,
     "last_5_weekly_ranks": [
       246
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 197
   },
   {
@@ -5912,14 +5912,14 @@
     "pct_1d": 0.83,
     "pct_1w": 3.64,
     "pct_1m": -0.93,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 79891456000,
+    "revenue": 16645999616,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 247,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 1.0108,
     "last_5_weekly_ranks": [
       247
@@ -5936,14 +5936,14 @@
     "pct_1d": 0.81,
     "pct_1w": 5.93,
     "pct_1m": 4.47,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 74673823744,
+    "revenue": 12963000320,
+    "exp_count": 7,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 248,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 1.0106,
     "last_5_weekly_ranks": [
       248
@@ -5967,12 +5967,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 249,
-    "delta": 13,
+    "delta": 0,
     "rsl_vs_sector": 0.9984,
     "last_5_weekly_ranks": [
       249
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 306
   },
   {
@@ -5984,14 +5984,14 @@
     "pct_1d": 0.58,
     "pct_1w": 0.67,
     "pct_1m": -8.79,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 14962738176,
+    "revenue": 7667999744,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 250,
-    "delta": -8,
+    "delta": 0,
     "rsl_vs_sector": 1.01,
     "last_5_weekly_ranks": [
       250
@@ -6008,19 +6008,19 @@
     "pct_1d": 2.8,
     "pct_1w": 4.55,
     "pct_1m": -2.38,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 29086676992,
+    "revenue": 24778000384,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 251,
-    "delta": 55,
+    "delta": 0,
     "rsl_vs_sector": 0.9923,
     "last_5_weekly_ranks": [
       251
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 333
   },
   {
@@ -6032,14 +6032,14 @@
     "pct_1d": 0.3,
     "pct_1w": 0.69,
     "pct_1m": -5.4,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 331686084608,
+    "revenue": 171222007808,
+    "exp_count": 16,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 252,
-    "delta": -16,
+    "delta": 0,
     "rsl_vs_sector": 1.0191,
     "last_5_weekly_ranks": [
       252
@@ -6063,12 +6063,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 253,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 0.9843,
     "last_5_weekly_ranks": [
       253
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 155
   },
   {
@@ -6087,7 +6087,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 254,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 0.9967,
     "last_5_weekly_ranks": [
       254
@@ -6104,14 +6104,14 @@
     "pct_1d": 0.59,
     "pct_1w": -0.56,
     "pct_1m": -6.83,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 133211226112,
+    "revenue": 12951600128,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 255,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 0.9391,
     "last_5_weekly_ranks": [
       255
@@ -6135,12 +6135,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 256,
-    "delta": 9,
+    "delta": 0,
     "rsl_vs_sector": 1.0557,
     "last_5_weekly_ranks": [
       256
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 435
   },
   {
@@ -6159,7 +6159,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 257,
-    "delta": -31,
+    "delta": 0,
     "rsl_vs_sector": 0.9894,
     "last_5_weekly_ranks": [
       257
@@ -6176,19 +6176,19 @@
     "pct_1d": 1.4,
     "pct_1w": 2.23,
     "pct_1m": 1.1,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 57153974272,
+    "revenue": 6216386048,
+    "exp_count": 8,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 258,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 0.9821,
     "last_5_weekly_ranks": [
       258
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 218
   },
   {
@@ -6207,12 +6207,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 259,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 0.9805,
     "last_5_weekly_ranks": [
       259
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 137
   },
   {
@@ -6224,19 +6224,19 @@
     "pct_1d": 1.59,
     "pct_1w": 3.51,
     "pct_1m": -1.03,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 35119312896,
+    "revenue": 12258003968,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 260,
-    "delta": 16,
+    "delta": 0,
     "rsl_vs_sector": 0.9875,
     "last_5_weekly_ranks": [
       260
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 350
   },
   {
@@ -6255,7 +6255,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 261,
-    "delta": -8,
+    "delta": 0,
     "rsl_vs_sector": 1.0047,
     "last_5_weekly_ranks": [
       261
@@ -6272,19 +6272,19 @@
     "pct_1d": 1.83,
     "pct_1w": 6.23,
     "pct_1m": -10.12,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 11055452160,
+    "revenue": 2601147904,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 262,
-    "delta": 19,
+    "delta": 0,
     "rsl_vs_sector": 1.0306,
     "last_5_weekly_ranks": [
       262
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 464
   },
   {
@@ -6296,14 +6296,14 @@
     "pct_1d": -0.21,
     "pct_1w": -0.08,
     "pct_1m": -3.5,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 16662345728,
+    "revenue": 6253000192,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 263,
-    "delta": -25,
+    "delta": 0,
     "rsl_vs_sector": 0.9797,
     "last_5_weekly_ranks": [
       263
@@ -6320,19 +6320,19 @@
     "pct_1d": 1.09,
     "pct_1w": 2.59,
     "pct_1m": -3.28,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 20937537536,
+    "revenue": 6957799936,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 264,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 0.9926,
     "last_5_weekly_ranks": [
       264
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 352
   },
   {
@@ -6344,14 +6344,14 @@
     "pct_1d": 0.46,
     "pct_1w": 1.55,
     "pct_1m": -3.92,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 22507112448,
+    "revenue": 8537800192,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 265,
-    "delta": -13,
+    "delta": 0,
     "rsl_vs_sector": 1.014,
     "last_5_weekly_ranks": [
       265
@@ -6368,14 +6368,14 @@
     "pct_1d": 0.5,
     "pct_1w": 3.22,
     "pct_1m": -0.02,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 176068837376,
+    "revenue": 28824999936,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 266,
-    "delta": -11,
+    "delta": 0,
     "rsl_vs_sector": 0.9919,
     "last_5_weekly_ranks": [
       266
@@ -6399,12 +6399,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 267,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.9915,
     "last_5_weekly_ranks": [
       267
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 245
   },
   {
@@ -6416,19 +6416,19 @@
     "pct_1d": 5.79,
     "pct_1w": 9.31,
     "pct_1m": 1.09,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 25521596416,
+    "revenue": 8193200128,
+    "exp_count": 13,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 268,
-    "delta": 84,
+    "delta": 0,
     "rsl_vs_sector": 1.0123,
     "last_5_weekly_ranks": [
       268
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 131
   },
   {
@@ -6440,14 +6440,14 @@
     "pct_1d": 0.73,
     "pct_1w": 4.22,
     "pct_1m": 0.02,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 83711893504,
+    "revenue": 8176000000,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 269,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 1.028,
     "last_5_weekly_ranks": [
       269
@@ -6464,19 +6464,19 @@
     "pct_1d": 1.95,
     "pct_1w": 4.28,
     "pct_1m": 3.85,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 16361552896,
+    "revenue": 2856811008,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 270,
-    "delta": 41,
+    "delta": 0,
     "rsl_vs_sector": 0.9773,
     "last_5_weekly_ranks": [
       270
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 140
   },
   {
@@ -6495,12 +6495,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 271,
-    "delta": 11,
+    "delta": 0,
     "rsl_vs_sector": 0.9842,
     "last_5_weekly_ranks": [
       271
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 452
   },
   {
@@ -6512,14 +6512,14 @@
     "pct_1d": 0.57,
     "pct_1w": 1.93,
     "pct_1m": 2.5,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 16998447104,
+    "revenue": 3658299904,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 272,
-    "delta": -14,
+    "delta": 0,
     "rsl_vs_sector": 1.0015,
     "last_5_weekly_ranks": [
       272
@@ -6536,14 +6536,14 @@
     "pct_1d": 1.15,
     "pct_1w": 2.95,
     "pct_1m": -6.04,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 71919706112,
+    "revenue": 18988156928,
+    "exp_count": 9,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 273,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 1.0113,
     "last_5_weekly_ranks": [
       273
@@ -6560,14 +6560,14 @@
     "pct_1d": -0.57,
     "pct_1w": -2.29,
     "pct_1m": 32.75,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 30889009152,
+    "revenue": 40194998272,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 274,
-    "delta": -33,
+    "delta": 0,
     "rsl_vs_sector": 1.0383,
     "last_5_weekly_ranks": [
       274
@@ -6584,14 +6584,14 @@
     "pct_1d": 0.43,
     "pct_1w": 3.82,
     "pct_1m": 10.05,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 34417672192,
+    "revenue": 7798994944,
+    "exp_count": 13,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 275,
-    "delta": -15,
+    "delta": 0,
     "rsl_vs_sector": 0.9764,
     "last_5_weekly_ranks": [
       275
@@ -6608,19 +6608,19 @@
     "pct_1d": 1.91,
     "pct_1w": 4.71,
     "pct_1m": -1.88,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 40197316608,
+    "revenue": 6670900224,
+    "exp_count": 8,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 276,
-    "delta": 17,
+    "delta": 0,
     "rsl_vs_sector": 1.0001,
     "last_5_weekly_ranks": [
       276
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 305
   },
   {
@@ -6639,7 +6639,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 277,
-    "delta": -13,
+    "delta": 0,
     "rsl_vs_sector": 1.0094,
     "last_5_weekly_ranks": [
       277
@@ -6663,12 +6663,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 278,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 0.9992,
     "last_5_weekly_ranks": [
       278
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 394
   },
   {
@@ -6687,7 +6687,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 279,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.9876,
     "last_5_weekly_ranks": [
       279
@@ -6704,14 +6704,14 @@
     "pct_1d": 0.42,
     "pct_1w": 4.06,
     "pct_1m": 0.22,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 172392054784,
+    "revenue": 26363000832,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 280,
-    "delta": -19,
+    "delta": 0,
     "rsl_vs_sector": 0.9988,
     "last_5_weekly_ranks": [
       280
@@ -6735,12 +6735,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 281,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 1.0246,
     "last_5_weekly_ranks": [
       281
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 338
   },
   {
@@ -6759,7 +6759,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 282,
-    "delta": -25,
+    "delta": 0,
     "rsl_vs_sector": 0.9983,
     "last_5_weekly_ranks": [
       282
@@ -6776,19 +6776,19 @@
     "pct_1d": 1.49,
     "pct_1w": 1.83,
     "pct_1m": 5.56,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 33058469888,
+    "revenue": 25774999552,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 283,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 0.9868,
     "last_5_weekly_ranks": [
       283
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 116
   },
   {
@@ -6807,7 +6807,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 284,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 0.9968,
     "last_5_weekly_ranks": [
       284
@@ -6824,14 +6824,14 @@
     "pct_1d": 0.67,
     "pct_1w": 3.95,
     "pct_1m": 1.04,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 72953102336,
+    "revenue": 94720000000,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 285,
-    "delta": -12,
+    "delta": 0,
     "rsl_vs_sector": 0.9968,
     "last_5_weekly_ranks": [
       285
@@ -6848,14 +6848,14 @@
     "pct_1d": 0.69,
     "pct_1w": 2.71,
     "pct_1m": -1.12,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 9564900352,
+    "revenue": 13733999616,
+    "exp_count": 3,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 286,
-    "delta": -11,
+    "delta": 0,
     "rsl_vs_sector": 0.9284,
     "last_5_weekly_ranks": [
       286
@@ -6872,14 +6872,14 @@
     "pct_1d": 0.71,
     "pct_1w": 0.7,
     "pct_1m": -1.29,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 342324019200,
+    "revenue": 67377999872,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 287,
-    "delta": -15,
+    "delta": 0,
     "rsl_vs_sector": 0.9282,
     "last_5_weekly_ranks": [
       287
@@ -6903,7 +6903,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 288,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 0.9949,
     "last_5_weekly_ranks": [
       288
@@ -6927,12 +6927,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 289,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.0208,
     "last_5_weekly_ranks": [
       289
     ],
-    "score": 3,
+    "score": 2,
     "rank_other": 336
   },
   {
@@ -6944,19 +6944,19 @@
     "pct_1d": 1.78,
     "pct_1w": 4.82,
     "pct_1m": 6.65,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 14691773440,
+    "revenue": 2224538112,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 290,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 0.97,
     "last_5_weekly_ranks": [
       290
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 85
   },
   {
@@ -6975,7 +6975,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 291,
-    "delta": -17,
+    "delta": 0,
     "rsl_vs_sector": 0.9941,
     "last_5_weekly_ranks": [
       291
@@ -6992,14 +6992,14 @@
     "pct_1d": 1.02,
     "pct_1w": 3.08,
     "pct_1m": 5.38,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 129350926336,
+    "revenue": 9893700608,
+    "exp_count": 10,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 292,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.9691,
     "last_5_weekly_ranks": [
       292
@@ -7023,12 +7023,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 293,
-    "delta": 27,
+    "delta": 0,
     "rsl_vs_sector": 1.0022,
     "last_5_weekly_ranks": [
       293
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 437
   },
   {
@@ -7047,12 +7047,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 294,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 0.9801,
     "last_5_weekly_ranks": [
       294
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 262
   },
   {
@@ -7064,19 +7064,19 @@
     "pct_1d": 3.42,
     "pct_1w": 3.79,
     "pct_1m": 34.92,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 44237832192,
+    "revenue": 29432999936,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 295,
-    "delta": 38,
+    "delta": 0,
     "rsl_vs_sector": 0.9264,
     "last_5_weekly_ranks": [
       295
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 3
   },
   {
@@ -7095,7 +7095,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 296,
-    "delta": -9,
+    "delta": 0,
     "rsl_vs_sector": 1.0006,
     "last_5_weekly_ranks": [
       296
@@ -7119,7 +7119,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 297,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 0.9795,
     "last_5_weekly_ranks": [
       297
@@ -7136,19 +7136,19 @@
     "pct_1d": 1.49,
     "pct_1w": 6.15,
     "pct_1m": -4.26,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 21371144192,
+    "revenue": 31545999360,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 298,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 0.9908,
     "last_5_weekly_ranks": [
       298
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 369
   },
   {
@@ -7167,7 +7167,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 299,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.9236,
     "last_5_weekly_ranks": [
       299
@@ -7184,14 +7184,14 @@
     "pct_1d": 0.39,
     "pct_1w": 3.72,
     "pct_1m": 3.09,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 99693436928,
+    "revenue": 175398993920,
+    "exp_count": 11,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 300,
-    "delta": -21,
+    "delta": 0,
     "rsl_vs_sector": 0.9998,
     "last_5_weekly_ranks": [
       300
@@ -7208,14 +7208,14 @@
     "pct_1d": 0.16,
     "pct_1w": 2.91,
     "pct_1m": 5.46,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 120510701568,
+    "revenue": 22407000064,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 301,
-    "delta": -21,
+    "delta": 0,
     "rsl_vs_sector": 0.9902,
     "last_5_weekly_ranks": [
       301
@@ -7232,19 +7232,19 @@
     "pct_1d": 0.41,
     "pct_1w": 2.96,
     "pct_1m": 12.42,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 55163539456,
+    "revenue": 18026000384,
+    "exp_count": 7,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 302,
-    "delta": 35,
+    "delta": 0,
     "rsl_vs_sector": 0.9886,
     "last_5_weekly_ranks": [
       302
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 88
   },
   {
@@ -7263,7 +7263,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 303,
-    "delta": -8,
+    "delta": 0,
     "rsl_vs_sector": 1.0355,
     "last_5_weekly_ranks": [
       303
@@ -7287,12 +7287,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 304,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 0.963,
     "last_5_weekly_ranks": [
       304
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 106
   },
   {
@@ -7311,7 +7311,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 305,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 0.9753,
     "last_5_weekly_ranks": [
       305
@@ -7328,14 +7328,14 @@
     "pct_1d": 0.81,
     "pct_1w": 2.94,
     "pct_1m": -3.29,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 26803431424,
+    "revenue": 16044999680,
+    "exp_count": 9,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 306,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 0.9745,
     "last_5_weekly_ranks": [
       306
@@ -7352,14 +7352,14 @@
     "pct_1d": 0.32,
     "pct_1w": 4.44,
     "pct_1m": -8.89,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 27159887872,
+    "revenue": 15134999552,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 307,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 0.9855,
     "last_5_weekly_ranks": [
       307
@@ -7376,19 +7376,19 @@
     "pct_1d": 1.27,
     "pct_1w": 9.82,
     "pct_1m": 6.69,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 50913521664,
+    "revenue": 186965000192,
+    "exp_count": 13,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 308,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 0.9945,
     "last_5_weekly_ranks": [
       308
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 53
   },
   {
@@ -7407,7 +7407,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 309,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 0.9599,
     "last_5_weekly_ranks": [
       309
@@ -7424,19 +7424,19 @@
     "pct_1d": 1.35,
     "pct_1w": 2.08,
     "pct_1m": -0.84,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 26525151232,
+    "revenue": 4155599872,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 310,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 0.9595,
     "last_5_weekly_ranks": [
       310
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 260
   },
   {
@@ -7448,14 +7448,14 @@
     "pct_1d": 0.99,
     "pct_1w": 1.02,
     "pct_1m": -2.33,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 12092243968,
+    "revenue": 5706258944,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 311,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 0.9722,
     "last_5_weekly_ranks": [
       311
@@ -7472,14 +7472,14 @@
     "pct_1d": -0.2,
     "pct_1w": 1.61,
     "pct_1m": 4.18,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 85450432512,
+    "revenue": 25666000896,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 312,
-    "delta": -26,
+    "delta": 0,
     "rsl_vs_sector": 0.9834,
     "last_5_weekly_ranks": [
       312
@@ -7496,14 +7496,14 @@
     "pct_1d": 0.02,
     "pct_1w": 5.78,
     "pct_1m": 1.44,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 13960253440,
+    "revenue": 15448000512,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 313,
-    "delta": -19,
+    "delta": 0,
     "rsl_vs_sector": 0.9831,
     "last_5_weekly_ranks": [
       313
@@ -7520,14 +7520,14 @@
     "pct_1d": 0.98,
     "pct_1w": 2.69,
     "pct_1m": -6.15,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 152243093504,
+    "revenue": 63623999488,
+    "exp_count": 13,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 314,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 0.9153,
     "last_5_weekly_ranks": [
       314
@@ -7544,14 +7544,14 @@
     "pct_1d": 0.79,
     "pct_1w": -10.24,
     "pct_1m": 2.63,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 81011638272,
+    "revenue": 9773958144,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 315,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 1.0174,
     "last_5_weekly_ranks": [
       315
@@ -7568,19 +7568,19 @@
     "pct_1d": 1.8,
     "pct_1w": 1.04,
     "pct_1m": -3.8,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 63423344640,
+    "revenue": 16565999616,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 316,
-    "delta": 11,
+    "delta": 0,
     "rsl_vs_sector": 0.9637,
     "last_5_weekly_ranks": [
       316
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 407
   },
   {
@@ -7592,14 +7592,14 @@
     "pct_1d": 0.61,
     "pct_1w": 3.15,
     "pct_1m": 20.41,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 22986827776,
+    "revenue": 34956001280,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 317,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 0.9675,
     "last_5_weekly_ranks": [
       317
@@ -7616,19 +7616,19 @@
     "pct_1d": 1.45,
     "pct_1w": 0.45,
     "pct_1m": 2.33,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 9982492672,
+    "revenue": 3189199872,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 318,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 0.9115,
     "last_5_weekly_ranks": [
       318
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 115
   },
   {
@@ -7647,7 +7647,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 319,
-    "delta": -16,
+    "delta": 0,
     "rsl_vs_sector": 1.0136,
     "last_5_weekly_ranks": [
       319
@@ -7664,14 +7664,14 @@
     "pct_1d": 0.83,
     "pct_1w": 3.8,
     "pct_1m": 9.31,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 112949911552,
+    "revenue": 26606000128,
+    "exp_count": 13,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 320,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 1.0243,
     "last_5_weekly_ranks": [
       320
@@ -7688,14 +7688,14 @@
     "pct_1d": 0.85,
     "pct_1w": 0.77,
     "pct_1m": -0.76,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 13754887168,
+    "revenue": 1715857024,
+    "exp_count": 3,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 321,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.9527,
     "last_5_weekly_ranks": [
       321
@@ -7712,14 +7712,14 @@
     "pct_1d": 0.46,
     "pct_1w": 0.56,
     "pct_1m": -2.98,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 152720490496,
+    "revenue": 63197999104,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 322,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 0.9855,
     "last_5_weekly_ranks": [
       322
@@ -7736,14 +7736,14 @@
     "pct_1d": 0.62,
     "pct_1w": 1.91,
     "pct_1m": -6.76,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 620508348416,
+    "revenue": 99334995968,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 323,
-    "delta": -8,
+    "delta": 0,
     "rsl_vs_sector": 0.9094,
     "last_5_weekly_ranks": [
       323
@@ -7760,19 +7760,19 @@
     "pct_1d": 1.4,
     "pct_1w": 6.25,
     "pct_1m": -5.95,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 3465285206016,
+    "revenue": 346444988416,
+    "exp_count": 22,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 324,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 1.0114,
     "last_5_weekly_ranks": [
       324
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 299
   },
   {
@@ -7784,9 +7784,9 @@
     "pct_1d": 1.15,
     "pct_1w": 3.95,
     "pct_1m": 1.11,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 287369330688,
+    "revenue": 43137998848,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -7808,14 +7808,14 @@
     "pct_1d": 0.38,
     "pct_1w": 0.85,
     "pct_1m": 3.48,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 15346744320,
+    "revenue": 6141000192,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 326,
-    "delta": -19,
+    "delta": 0,
     "rsl_vs_sector": 1.0108,
     "last_5_weekly_ranks": [
       326
@@ -7832,19 +7832,19 @@
     "pct_1d": 2.33,
     "pct_1w": 3.56,
     "pct_1m": -2.68,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 11055006720,
+    "revenue": 6444344832,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 327,
-    "delta": 15,
+    "delta": 0,
     "rsl_vs_sector": 1.008,
     "last_5_weekly_ranks": [
       327
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 409
   },
   {
@@ -7863,7 +7863,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 328,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 0.9054,
     "last_5_weekly_ranks": [
       328
@@ -7880,14 +7880,14 @@
     "pct_1d": 0.14,
     "pct_1w": 3.71,
     "pct_1m": -13.6,
-    "market_cap": null,
+    "market_cap": 26948216832,
     "revenue": null,
-    "exp_count": 0,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 329,
-    "delta": -15,
+    "delta": 0,
     "rsl_vs_sector": 0.9964,
     "last_5_weekly_ranks": [
       329
@@ -7911,7 +7911,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 330,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 0.9472,
     "last_5_weekly_ranks": [
       330
@@ -7928,19 +7928,19 @@
     "pct_1d": 1.94,
     "pct_1w": 8.0,
     "pct_1m": 27.16,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 66887331840,
+    "revenue": 46739001344,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 331,
-    "delta": 52,
+    "delta": 0,
     "rsl_vs_sector": 1.0052,
     "last_5_weekly_ranks": [
       331
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 21
   },
   {
@@ -7952,14 +7952,14 @@
     "pct_1d": 0.27,
     "pct_1w": 1.62,
     "pct_1m": 5.57,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 87148429312,
+    "revenue": 9584870400,
+    "exp_count": 8,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 332,
-    "delta": -11,
+    "delta": 0,
     "rsl_vs_sector": 0.9521,
     "last_5_weekly_ranks": [
       332
@@ -7976,14 +7976,14 @@
     "pct_1d": 0.37,
     "pct_1w": 3.61,
     "pct_1m": -2.04,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 38682636288,
+    "revenue": 85148999680,
+    "exp_count": 9,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 333,
-    "delta": -11,
+    "delta": 0,
     "rsl_vs_sector": 0.952,
     "last_5_weekly_ranks": [
       333
@@ -8000,19 +8000,19 @@
     "pct_1d": 1.22,
     "pct_1w": 2.32,
     "pct_1m": -1.92,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 12939311104,
+    "revenue": 7685700096,
+    "exp_count": 8,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 334,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 0.9506,
     "last_5_weekly_ranks": [
       334
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 300
   },
   {
@@ -8031,12 +8031,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 335,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.9907,
     "last_5_weekly_ranks": [
       335
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 465
   },
   {
@@ -8055,7 +8055,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 336,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 0.9651,
     "last_5_weekly_ranks": [
       336
@@ -8079,12 +8079,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 337,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 0.8995,
     "last_5_weekly_ranks": [
       337
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 208
   },
   {
@@ -8096,14 +8096,14 @@
     "pct_1d": 0.69,
     "pct_1w": 2.01,
     "pct_1m": -4.05,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 25186942976,
+    "revenue": 9656000512,
+    "exp_count": 7,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 338,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 0.953,
     "last_5_weekly_ranks": [
       338
@@ -8120,19 +8120,19 @@
     "pct_1d": 1.27,
     "pct_1w": 5.3,
     "pct_1m": 1.17,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 86466134016,
+    "revenue": 23821225984,
+    "exp_count": 13,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 339,
-    "delta": 5,
+    "delta": 0,
     "rsl_vs_sector": 0.9886,
     "last_5_weekly_ranks": [
       339
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 200
   },
   {
@@ -8151,7 +8151,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 340,
-    "delta": -10,
+    "delta": 0,
     "rsl_vs_sector": 0.9884,
     "last_5_weekly_ranks": [
       340
@@ -8168,19 +8168,19 @@
     "pct_1d": 1.16,
     "pct_1w": 0.87,
     "pct_1m": -3.36,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 20749256704,
+    "revenue": 9822900224,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 341,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 1.0095,
     "last_5_weekly_ranks": [
       341
     ],
-    "score": 2,
+    "score": 1,
     "rank_other": 431
   },
   {
@@ -8199,7 +8199,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 342,
-    "delta": -10,
+    "delta": 0,
     "rsl_vs_sector": 0.9613,
     "last_5_weekly_ranks": [
       342
@@ -8216,19 +8216,19 @@
     "pct_1d": 0.93,
     "pct_1w": 4.54,
     "pct_1m": 5.85,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 16293431296,
+    "revenue": 9164999680,
+    "exp_count": 3,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 343,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 0.8985,
     "last_5_weekly_ranks": [
       343
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 129
   },
   {
@@ -8240,14 +8240,14 @@
     "pct_1d": 0.83,
     "pct_1w": 1.36,
     "pct_1m": -1.91,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 9554895872,
+    "revenue": 1352390016,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 344,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 0.9377,
     "last_5_weekly_ranks": [
       344
@@ -8271,12 +8271,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 345,
-    "delta": 13,
+    "delta": 0,
     "rsl_vs_sector": 0.9692,
     "last_5_weekly_ranks": [
       345
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 138
   },
   {
@@ -8295,7 +8295,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 346,
-    "delta": -11,
+    "delta": 0,
     "rsl_vs_sector": 0.9692,
     "last_5_weekly_ranks": [
       346
@@ -8312,19 +8312,19 @@
     "pct_1d": 1.2,
     "pct_1w": 2.78,
     "pct_1m": -7.74,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 113819000832,
+    "revenue": 26300000256,
+    "exp_count": 8,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 347,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 0.894,
     "last_5_weekly_ranks": [
       347
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 432
   },
   {
@@ -8336,19 +8336,19 @@
     "pct_1d": 0.4,
     "pct_1w": 3.93,
     "pct_1m": 5.75,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 23502082048,
+    "revenue": 6593699840,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 348,
-    "delta": 28,
+    "delta": 0,
     "rsl_vs_sector": 0.9583,
     "last_5_weekly_ranks": [
       348
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 158
   },
   {
@@ -8360,14 +8360,14 @@
     "pct_1d": 1.07,
     "pct_1w": 2.8,
     "pct_1m": 1.84,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 12438668288,
+    "revenue": 7135300096,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 349,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.9833,
     "last_5_weekly_ranks": [
       349
@@ -8384,14 +8384,14 @@
     "pct_1d": 0.97,
     "pct_1w": 3.74,
     "pct_1m": -7.09,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 57929793536,
+    "revenue": 82560000000,
+    "exp_count": 8,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 350,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 0.9829,
     "last_5_weekly_ranks": [
       350
@@ -8408,14 +8408,14 @@
     "pct_1d": 0.58,
     "pct_1w": -2.89,
     "pct_1m": -7.01,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 23428507648,
+    "revenue": 6010754048,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 351,
-    "delta": -10,
+    "delta": 0,
     "rsl_vs_sector": 0.8923,
     "last_5_weekly_ranks": [
       351
@@ -8432,14 +8432,14 @@
     "pct_1d": 0.41,
     "pct_1w": -1.87,
     "pct_1m": 0.49,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 176400203776,
+    "revenue": 43120001024,
+    "exp_count": 16,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 352,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 0.9925,
     "last_5_weekly_ranks": [
       352
@@ -8456,19 +8456,19 @@
     "pct_1d": 1.19,
     "pct_1w": 4.28,
     "pct_1m": -5.97,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 34571202560,
+    "revenue": 29585999872,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 353,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 0.9818,
     "last_5_weekly_ranks": [
       353
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 402
   },
   {
@@ -8487,7 +8487,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 354,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 0.9811,
     "last_5_weekly_ranks": [
       354
@@ -8504,14 +8504,14 @@
     "pct_1d": 0.86,
     "pct_1w": 3.74,
     "pct_1m": -3.9,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 21508675584,
+    "revenue": 18781999104,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 355,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 0.9809,
     "last_5_weekly_ranks": [
       355
@@ -8528,14 +8528,14 @@
     "pct_1d": 0.9,
     "pct_1w": 3.24,
     "pct_1m": 11.13,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 141197328384,
+    "revenue": 7057999872,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 356,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.9804,
     "last_5_weekly_ranks": [
       356
@@ -8552,14 +8552,14 @@
     "pct_1d": 1.14,
     "pct_1w": 4.45,
     "pct_1m": -6.58,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 38175899648,
+    "revenue": 61794000896,
+    "exp_count": 8,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 357,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.9803,
     "last_5_weekly_ranks": [
       357
@@ -8576,19 +8576,19 @@
     "pct_1d": 0.43,
     "pct_1w": 3.98,
     "pct_1m": 8.53,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 18651281408,
+    "revenue": 8794999808,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 358,
-    "delta": 34,
+    "delta": 0,
     "rsl_vs_sector": 0.9525,
     "last_5_weekly_ranks": [
       358
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 210
   },
   {
@@ -8600,19 +8600,19 @@
     "pct_1d": 0.9,
     "pct_1w": 3.26,
     "pct_1m": -0.59,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 16476209152,
+    "revenue": 25332613120,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 359,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 0.9591,
     "last_5_weekly_ranks": [
       359
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 349
   },
   {
@@ -8624,19 +8624,19 @@
     "pct_1d": 0.79,
     "pct_1w": 4.19,
     "pct_1m": 3.35,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 14391995392,
+    "revenue": 9164999680,
+    "exp_count": 3,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 360,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 0.8876,
     "last_5_weekly_ranks": [
       360
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 157
   },
   {
@@ -8648,19 +8648,19 @@
     "pct_1d": 0.72,
     "pct_1w": 0.76,
     "pct_1m": 1.55,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 51897847808,
+    "revenue": 13592000512,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 361,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.9382,
     "last_5_weekly_ranks": [
       361
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 263
   },
   {
@@ -8672,14 +8672,14 @@
     "pct_1d": 0.54,
     "pct_1w": 3.76,
     "pct_1m": -1.66,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 239667724288,
+    "revenue": 83112001536,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 362,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 0.9733,
     "last_5_weekly_ranks": [
       362
@@ -8696,19 +8696,19 @@
     "pct_1d": 0.92,
     "pct_1w": 2.94,
     "pct_1m": 0.45,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 35182813184,
+    "revenue": 65552998400,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 363,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 0.9479,
     "last_5_weekly_ranks": [
       363
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 209
   },
   {
@@ -8727,12 +8727,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 364,
-    "delta": 11,
+    "delta": 0,
     "rsl_vs_sector": 0.9932,
     "last_5_weekly_ranks": [
       364
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 458
   },
   {
@@ -8744,14 +8744,14 @@
     "pct_1d": 0.38,
     "pct_1w": -0.03,
     "pct_1m": -7.16,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 19733338112,
+    "revenue": 10853999616,
+    "exp_count": 7,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 365,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 0.9914,
     "last_5_weekly_ranks": [
       365
@@ -8768,14 +8768,14 @@
     "pct_1d": 0.48,
     "pct_1w": 0.42,
     "pct_1m": -5.99,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 16087374848,
+    "revenue": 9415300096,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 366,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.9698,
     "last_5_weekly_ranks": [
       366
@@ -8799,12 +8799,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 367,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 0.9896,
     "last_5_weekly_ranks": [
       367
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 440
   },
   {
@@ -8823,7 +8823,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 368,
-    "delta": -22,
+    "delta": 0,
     "rsl_vs_sector": 0.978,
     "last_5_weekly_ranks": [
       368
@@ -8840,14 +8840,14 @@
     "pct_1d": -1.67,
     "pct_1w": -6.94,
     "pct_1m": 13.01,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 52407975936,
+    "revenue": 7157000192,
+    "exp_count": 7,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 369,
-    "delta": -40,
+    "delta": 0,
     "rsl_vs_sector": 0.978,
     "last_5_weekly_ranks": [
       369
@@ -8871,7 +8871,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 370,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 0.9663,
     "last_5_weekly_ranks": [
       370
@@ -8888,14 +8888,14 @@
     "pct_1d": 0.17,
     "pct_1w": 8.76,
     "pct_1m": 3.5,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 31680366592,
+    "revenue": 22219882496,
+    "exp_count": 11,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 371,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 0.9865,
     "last_5_weekly_ranks": [
       371
@@ -8919,12 +8919,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 372,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 0.9656,
     "last_5_weekly_ranks": [
       372
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 311
   },
   {
@@ -8943,12 +8943,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 373,
-    "delta": 27,
+    "delta": 0,
     "rsl_vs_sector": 0.9409,
     "last_5_weekly_ranks": [
       373
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 9
   },
   {
@@ -8960,14 +8960,14 @@
     "pct_1d": 2.62,
     "pct_1w": 2.8,
     "pct_1m": -6.8,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 39755517952,
+    "revenue": 10428999680,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 374,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 0.9755,
     "last_5_weekly_ranks": [
       374
@@ -8991,12 +8991,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 375,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 0.9647,
     "last_5_weekly_ranks": [
       375
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 325
   },
   {
@@ -9015,7 +9015,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 376,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 0.8764,
     "last_5_weekly_ranks": [
       376
@@ -9039,12 +9039,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 377,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 0.9643,
     "last_5_weekly_ranks": [
       377
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 351
   },
   {
@@ -9056,19 +9056,19 @@
     "pct_1d": 1.4,
     "pct_1w": 8.34,
     "pct_1m": 0.68,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 69417672704,
+    "revenue": 36886999040,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 378,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 0.9481,
     "last_5_weekly_ranks": [
       378
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 268
   },
   {
@@ -9080,14 +9080,14 @@
     "pct_1d": -0.02,
     "pct_1w": 2.8,
     "pct_1m": -4.16,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 39548850176,
+    "revenue": 6409699840,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 379,
-    "delta": -11,
+    "delta": 0,
     "rsl_vs_sector": 0.8773,
     "last_5_weekly_ranks": [
       379
@@ -9111,7 +9111,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 380,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 0.9618,
     "last_5_weekly_ranks": [
       380
@@ -9128,14 +9128,14 @@
     "pct_1d": 0.36,
     "pct_1w": 3.75,
     "pct_1m": 5.89,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 44378722304,
+    "revenue": 8988999680,
+    "exp_count": 9,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 381,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 0.9363,
     "last_5_weekly_ranks": [
       381
@@ -9152,19 +9152,19 @@
     "pct_1d": 1.18,
     "pct_1w": 5.98,
     "pct_1m": 3.89,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 56615120896,
+    "revenue": 29080500224,
+    "exp_count": 9,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 382,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 0.9355,
     "last_5_weekly_ranks": [
       382
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 201
   },
   {
@@ -9183,7 +9183,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 383,
-    "delta": -14,
+    "delta": 0,
     "rsl_vs_sector": 0.9349,
     "last_5_weekly_ranks": [
       383
@@ -9200,19 +9200,19 @@
     "pct_1d": 1.3,
     "pct_1w": 8.45,
     "pct_1m": 11.41,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 269333905408,
+    "revenue": 49734631424,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 384,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 0.8734,
     "last_5_weekly_ranks": [
       384
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 43
   },
   {
@@ -9224,14 +9224,14 @@
     "pct_1d": 0.75,
     "pct_1w": 3.34,
     "pct_1m": -3.56,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 29601933312,
+    "revenue": 15808000000,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 385,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 0.9588,
     "last_5_weekly_ranks": [
       385
@@ -9255,7 +9255,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 386,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.9434,
     "last_5_weekly_ranks": [
       386
@@ -9272,19 +9272,19 @@
     "pct_1d": 1.64,
     "pct_1w": 8.2,
     "pct_1m": 0.88,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 25649188864,
+    "revenue": 22475999232,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 387,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 0.943,
     "last_5_weekly_ranks": [
       387
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 211
   },
   {
@@ -9303,7 +9303,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 388,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.9681,
     "last_5_weekly_ranks": [
       388
@@ -9320,14 +9320,14 @@
     "pct_1d": 0.67,
     "pct_1w": 3.85,
     "pct_1m": -1.48,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 18172583936,
+    "revenue": 5265299968,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 389,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 0.9328,
     "last_5_weekly_ranks": [
       389
@@ -9351,7 +9351,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 390,
-    "delta": -33,
+    "delta": 0,
     "rsl_vs_sector": 0.967,
     "last_5_weekly_ranks": [
       390
@@ -9399,12 +9399,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 392,
-    "delta": 13,
+    "delta": 0,
     "rsl_vs_sector": 0.928,
     "last_5_weekly_ranks": [
       392
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 24
   },
   {
@@ -9423,7 +9423,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 393,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 0.9709,
     "last_5_weekly_ranks": [
       393
@@ -9440,14 +9440,14 @@
     "pct_1d": 1.17,
     "pct_1w": 6.7,
     "pct_1m": -1.06,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 52534468608,
+    "revenue": 24974000128,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 394,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.9349,
     "last_5_weekly_ranks": [
       394
@@ -9464,19 +9464,19 @@
     "pct_1d": 1.94,
     "pct_1w": 3.79,
     "pct_1m": 1.79,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 74933321728,
+    "revenue": 21916999680,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 395,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 0.9539,
     "last_5_weekly_ranks": [
       395
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 198
   },
   {
@@ -9495,12 +9495,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 396,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.9283,
     "last_5_weekly_ranks": [
       396
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 342
   },
   {
@@ -9512,14 +9512,14 @@
     "pct_1d": 0.81,
     "pct_1w": 3.52,
     "pct_1m": -1.77,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 827222392832,
+    "revenue": 190732992512,
+    "exp_count": 13,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 397,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.9422,
     "last_5_weekly_ranks": [
       397
@@ -9536,19 +9536,19 @@
     "pct_1d": 1.19,
     "pct_1w": 4.03,
     "pct_1m": 3.5,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 22591750144,
+    "revenue": 9059000320,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 398,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.9181,
     "last_5_weekly_ranks": [
       398
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 190
   },
   {
@@ -9567,7 +9567,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 399,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 0.8551,
     "last_5_weekly_ranks": [
       399
@@ -9591,7 +9591,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 400,
-    "delta": -20,
+    "delta": 0,
     "rsl_vs_sector": 0.95,
     "last_5_weekly_ranks": [
       400
@@ -9608,19 +9608,19 @@
     "pct_1d": 2.51,
     "pct_1w": -1.56,
     "pct_1m": -3.85,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 8293348864,
+    "revenue": 7268730880,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 401,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 0.9245,
     "last_5_weekly_ranks": [
       401
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 424
   },
   {
@@ -9632,9 +9632,9 @@
     "pct_1d": 0.67,
     "pct_1w": 5.82,
     "pct_1m": 19.41,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 36626251776,
+    "revenue": 5603400192,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -9663,7 +9663,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 403,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 0.8508,
     "last_5_weekly_ranks": [
       403
@@ -9680,14 +9680,14 @@
     "pct_1d": 0.77,
     "pct_1w": -1.05,
     "pct_1m": -12.32,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 20973002752,
+    "revenue": 15976123392,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 404,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 0.9216,
     "last_5_weekly_ranks": [
       404
@@ -9711,7 +9711,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 405,
-    "delta": -11,
+    "delta": 0,
     "rsl_vs_sector": 0.8491,
     "last_5_weekly_ranks": [
       405
@@ -9728,19 +9728,19 @@
     "pct_1d": 1.88,
     "pct_1w": 0.02,
     "pct_1m": 9.63,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 376859230208,
+    "revenue": 77808001024,
+    "exp_count": 16,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 406,
-    "delta": 10,
+    "delta": 0,
     "rsl_vs_sector": 0.9372,
     "last_5_weekly_ranks": [
       406
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 26
   },
   {
@@ -9752,19 +9752,19 @@
     "pct_1d": 1.59,
     "pct_1w": 5.11,
     "pct_1m": -7.77,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 21127211008,
+    "revenue": 16627999744,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 407,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 0.9273,
     "last_5_weekly_ranks": [
       407
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 450
   },
   {
@@ -9783,7 +9783,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 408,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 0.9101,
     "last_5_weekly_ranks": [
       408
@@ -9800,14 +9800,14 @@
     "pct_1d": 0.83,
     "pct_1w": 2.65,
     "pct_1m": -1.26,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 43211436032,
+    "revenue": 15495000064,
+    "exp_count": 10,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 409,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.9247,
     "last_5_weekly_ranks": [
       409
@@ -9824,19 +9824,19 @@
     "pct_1d": 1.17,
     "pct_1w": 0.34,
     "pct_1m": 3.14,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 313921536000,
+    "revenue": 450059010048,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 410,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 0.8363,
     "last_5_weekly_ranks": [
       410
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 266
   },
   {
@@ -9848,19 +9848,19 @@
     "pct_1d": 2.19,
     "pct_1w": 4.23,
     "pct_1m": -1.95,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 20545720320,
+    "revenue": 31484000256,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 411,
-    "delta": 16,
+    "delta": 0,
     "rsl_vs_sector": 0.9391,
     "last_5_weekly_ranks": [
       411
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 395
   },
   {
@@ -9872,14 +9872,14 @@
     "pct_1d": -0.12,
     "pct_1w": 2.27,
     "pct_1m": 0.38,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 20910823424,
+    "revenue": 13325219840,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 412,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 0.8954,
     "last_5_weekly_ranks": [
       412
@@ -9896,14 +9896,14 @@
     "pct_1d": 0.51,
     "pct_1w": 1.51,
     "pct_1m": -5.17,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 28352180224,
+    "revenue": 9332200448,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 413,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.9169,
     "last_5_weekly_ranks": [
       413
@@ -9920,19 +9920,19 @@
     "pct_1d": 1.22,
     "pct_1w": 1.39,
     "pct_1m": -6.41,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 20291563520,
+    "revenue": 7703399936,
+    "exp_count": 9,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 414,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 0.9169,
     "last_5_weekly_ranks": [
       414
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 466
   },
   {
@@ -9944,9 +9944,9 @@
     "pct_1d": 0.78,
     "pct_1w": 1.2,
     "pct_1m": -3.23,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 13945860096,
+    "revenue": 6997000192,
+    "exp_count": 7,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -9975,12 +9975,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 416,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 0.834,
     "last_5_weekly_ranks": [
       416
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 119
   },
   {
@@ -9992,14 +9992,14 @@
     "pct_1d": 0.1,
     "pct_1w": 2.7,
     "pct_1m": 1.71,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 35480068096,
+    "revenue": 5786721792,
+    "exp_count": 4,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 417,
-    "delta": -8,
+    "delta": 0,
     "rsl_vs_sector": 0.8915,
     "last_5_weekly_ranks": [
       417
@@ -10016,19 +10016,19 @@
     "pct_1d": 1.08,
     "pct_1w": 3.34,
     "pct_1m": -7.77,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 83457662976,
+    "revenue": 27886000128,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 418,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.9142,
     "last_5_weekly_ranks": [
       418
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 442
   },
   {
@@ -10040,14 +10040,14 @@
     "pct_1d": -0.48,
     "pct_1w": -2.56,
     "pct_1m": 12.2,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 26856734720,
+    "revenue": 6369200128,
+    "exp_count": 17,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 419,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 0.9221,
     "last_5_weekly_ranks": [
       419
@@ -10071,12 +10071,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 420,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 0.8303,
     "last_5_weekly_ranks": [
       420
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 124
   },
   {
@@ -10088,14 +10088,14 @@
     "pct_1d": -0.04,
     "pct_1w": 1.93,
     "pct_1m": -1.53,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 86973685760,
+    "revenue": 23227099136,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 421,
-    "delta": -8,
+    "delta": 0,
     "rsl_vs_sector": 0.8882,
     "last_5_weekly_ranks": [
       421
@@ -10112,14 +10112,14 @@
     "pct_1d": 0.74,
     "pct_1w": 4.12,
     "pct_1m": -9.31,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 10379512832,
+    "revenue": 10871429120,
+    "exp_count": 13,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 422,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.8964,
     "last_5_weekly_ranks": [
       422
@@ -10143,12 +10143,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 423,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 0.8938,
     "last_5_weekly_ranks": [
       423
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 194
   },
   {
@@ -10167,7 +10167,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 424,
-    "delta": -7,
+    "delta": 0,
     "rsl_vs_sector": 0.8933,
     "last_5_weekly_ranks": [
       424
@@ -10191,7 +10191,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 425,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 0.9269,
     "last_5_weekly_ranks": [
       425
@@ -10208,19 +10208,19 @@
     "pct_1d": 3.98,
     "pct_1w": 3.21,
     "pct_1m": -7.57,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 21988642816,
+    "revenue": 13603999744,
+    "exp_count": 12,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 426,
-    "delta": 26,
+    "delta": 0,
     "rsl_vs_sector": 0.8914,
     "last_5_weekly_ranks": [
       426
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 400
   },
   {
@@ -10232,14 +10232,14 @@
     "pct_1d": 0.83,
     "pct_1w": 2.83,
     "pct_1m": -7.53,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 42715336704,
+    "revenue": 11157000192,
+    "exp_count": 10,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 427,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 0.9057,
     "last_5_weekly_ranks": [
       427
@@ -10256,19 +10256,19 @@
     "pct_1d": 2.25,
     "pct_1w": 0.42,
     "pct_1m": -13.09,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 16544151552,
+    "revenue": 18095699968,
+    "exp_count": 10,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 428,
-    "delta": 6,
+    "delta": 0,
     "rsl_vs_sector": 0.8656,
     "last_5_weekly_ranks": [
       428
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 487
   },
   {
@@ -10280,14 +10280,14 @@
     "pct_1d": 0.97,
     "pct_1w": 2.32,
     "pct_1m": -9.75,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 51355230208,
+    "revenue": 18276999168,
+    "exp_count": 9,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 429,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 0.9038,
     "last_5_weekly_ranks": [
       429
@@ -10311,7 +10311,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 430,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.8878,
     "last_5_weekly_ranks": [
       430
@@ -10335,7 +10335,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 431,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 0.8988,
     "last_5_weekly_ranks": [
       431
@@ -10352,14 +10352,14 @@
     "pct_1d": 0.85,
     "pct_1w": -2.12,
     "pct_1m": -5.82,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 49445933056,
+    "revenue": 44487000064,
+    "exp_count": 16,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 432,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.8845,
     "last_5_weekly_ranks": [
       432
@@ -10376,19 +10376,19 @@
     "pct_1d": -0.13,
     "pct_1w": 1.06,
     "pct_1m": 12.92,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 215378313216,
+    "revenue": 44039999488,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 433,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 0.8754,
     "last_5_weekly_ranks": [
       433
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 64
   },
   {
@@ -10400,14 +10400,14 @@
     "pct_1d": 0.74,
     "pct_1w": 4.65,
     "pct_1m": -4.68,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 125923852288,
+    "revenue": 56526000128,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 434,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.8752,
     "last_5_weekly_ranks": [
       434
@@ -10424,14 +10424,14 @@
     "pct_1d": 1.23,
     "pct_1w": 3.75,
     "pct_1m": 4.29,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 12198042624,
+    "revenue": 5447900160,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 435,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.875,
     "last_5_weekly_ranks": [
       435
@@ -10448,14 +10448,14 @@
     "pct_1d": 0.76,
     "pct_1w": 3.57,
     "pct_1m": -7.14,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 80545939456,
+    "revenue": 24944001024,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 436,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 0.8963,
     "last_5_weekly_ranks": [
       436
@@ -10472,19 +10472,19 @@
     "pct_1d": 0.98,
     "pct_1w": 3.7,
     "pct_1m": -5.6,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 19964166144,
+    "revenue": 9783000064,
+    "exp_count": 9,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 437,
-    "delta": 8,
+    "delta": 0,
     "rsl_vs_sector": 0.895,
     "last_5_weekly_ranks": [
       437
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 404
   },
   {
@@ -10496,14 +10496,14 @@
     "pct_1d": 1.19,
     "pct_1w": -2.46,
     "pct_1m": -3.09,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 8415130112,
+    "revenue": 17722869760,
+    "exp_count": 11,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 438,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 0.8802,
     "last_5_weekly_ranks": [
       438
@@ -10527,12 +10527,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 439,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.8103,
     "last_5_weekly_ranks": [
       439
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 358
   },
   {
@@ -10551,7 +10551,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 440,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.8098,
     "last_5_weekly_ranks": [
       440
@@ -10575,12 +10575,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 441,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 0.8992,
     "last_5_weekly_ranks": [
       441
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 428
   },
   {
@@ -10599,12 +10599,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 442,
-    "delta": 13,
+    "delta": 0,
     "rsl_vs_sector": 0.8659,
     "last_5_weekly_ranks": [
       442
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 410
   },
   {
@@ -10623,12 +10623,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 443,
-    "delta": 7,
+    "delta": 0,
     "rsl_vs_sector": 0.8715,
     "last_5_weekly_ranks": [
       443
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 433
   },
   {
@@ -10640,14 +10640,14 @@
     "pct_1d": 0.44,
     "pct_1w": 0.57,
     "pct_1m": 2.24,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 236282740736,
+    "revenue": 71036002304,
+    "exp_count": 21,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 444,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 0.8853,
     "last_5_weekly_ranks": [
       444
@@ -10664,14 +10664,14 @@
     "pct_1d": 1.02,
     "pct_1w": 8.81,
     "pct_1m": 22.37,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 18247413760,
+    "revenue": 53991112704,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 445,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.8935,
     "last_5_weekly_ranks": [
       445
@@ -10688,14 +10688,14 @@
     "pct_1d": 0.66,
     "pct_1w": 2.08,
     "pct_1m": -8.09,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 19187152896,
+    "revenue": 7575000064,
+    "exp_count": 10,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 446,
-    "delta": -4,
+    "delta": 0,
     "rsl_vs_sector": 0.8831,
     "last_5_weekly_ranks": [
       446
@@ -10712,9 +10712,9 @@
     "pct_1d": 0.86,
     "pct_1w": 2.63,
     "pct_1m": -9.78,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 20839202816,
+    "revenue": 7331999744,
+    "exp_count": 10,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -10743,7 +10743,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 448,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.8793,
     "last_5_weekly_ranks": [
       448
@@ -10767,12 +10767,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 449,
-    "delta": 5,
+    "delta": 0,
     "rsl_vs_sector": 0.8779,
     "last_5_weekly_ranks": [
       449
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 247
   },
   {
@@ -10784,19 +10784,19 @@
     "pct_1d": 0.56,
     "pct_1w": 0.51,
     "pct_1m": -0.08,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 263622983680,
+    "revenue": 79794003968,
+    "exp_count": 16,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 450,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.8769,
     "last_5_weekly_ranks": [
       450
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 316
   },
   {
@@ -10815,7 +10815,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 451,
-    "delta": -8,
+    "delta": 0,
     "rsl_vs_sector": 0.8525,
     "last_5_weekly_ranks": [
       451
@@ -10832,19 +10832,19 @@
     "pct_1d": 1.49,
     "pct_1w": 5.23,
     "pct_1m": -6.95,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 27389112320,
+    "revenue": 9815000064,
+    "exp_count": 11,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 452,
-    "delta": 9,
+    "delta": 0,
     "rsl_vs_sector": 0.8744,
     "last_5_weekly_ranks": [
       452
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 397
   },
   {
@@ -10856,19 +10856,19 @@
     "pct_1d": 1.86,
     "pct_1w": 2.56,
     "pct_1m": -1.7,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 15941036032,
+    "revenue": 24177999872,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 453,
-    "delta": 9,
+    "delta": 0,
     "rsl_vs_sector": 0.8923,
     "last_5_weekly_ranks": [
       453
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 416
   },
   {
@@ -10887,12 +10887,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 454,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 0.8595,
     "last_5_weekly_ranks": [
       454
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 449
   },
   {
@@ -10911,7 +10911,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 455,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.8824,
     "last_5_weekly_ranks": [
       455
@@ -10928,14 +10928,14 @@
     "pct_1d": -1.45,
     "pct_1w": -7.35,
     "pct_1m": -1.51,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 22507698176,
+    "revenue": 5489999872,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 456,
-    "delta": -19,
+    "delta": 0,
     "rsl_vs_sector": 0.8824,
     "last_5_weekly_ranks": [
       456
@@ -10952,14 +10952,14 @@
     "pct_1d": -1.23,
     "pct_1w": -2.26,
     "pct_1m": -14.15,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 61617426432,
+    "revenue": 25166804992,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 457,
-    "delta": -21,
+    "delta": 0,
     "rsl_vs_sector": 0.8578,
     "last_5_weekly_ranks": [
       457
@@ -10976,9 +10976,9 @@
     "pct_1d": 0.77,
     "pct_1w": 2.58,
     "pct_1m": -7.9,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 10778829824,
+    "revenue": 6274907136,
+    "exp_count": 3,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -11000,9 +11000,9 @@
     "pct_1d": 0.81,
     "pct_1w": 2.19,
     "pct_1m": -9.63,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 27549452288,
+    "revenue": 9464000512,
+    "exp_count": 8,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -11024,19 +11024,19 @@
     "pct_1d": 1.24,
     "pct_1w": 1.35,
     "pct_1m": -19.51,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 10308619264,
+    "revenue": 12063194112,
+    "exp_count": 10,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 460,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 0.8314,
     "last_5_weekly_ranks": [
       460
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 498
   },
   {
@@ -11055,12 +11055,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 461,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 0.8655,
     "last_5_weekly_ranks": [
       461
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 462
   },
   {
@@ -11079,7 +11079,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 462,
-    "delta": -2,
+    "delta": 0,
     "rsl_vs_sector": 0.8743,
     "last_5_weekly_ranks": [
       462
@@ -11103,12 +11103,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 463,
-    "delta": 13,
+    "delta": 0,
     "rsl_vs_sector": 0.8741,
     "last_5_weekly_ranks": [
       463
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 23
   },
   {
@@ -11120,14 +11120,14 @@
     "pct_1d": -1.41,
     "pct_1w": -11.59,
     "pct_1m": 20.71,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 859512700928,
+    "revenue": 183157997568,
+    "exp_count": 22,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 464,
-    "delta": -15,
+    "delta": 0,
     "rsl_vs_sector": 0.8723,
     "last_5_weekly_ranks": [
       464
@@ -11144,14 +11144,14 @@
     "pct_1d": -0.79,
     "pct_1w": -5.33,
     "pct_1m": 31.4,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 134670278656,
+    "revenue": 14481999872,
+    "exp_count": 16,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 465,
-    "delta": -9,
+    "delta": 0,
     "rsl_vs_sector": 0.8712,
     "last_5_weekly_ranks": [
       465
@@ -11199,7 +11199,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 467,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 0.8152,
     "last_5_weekly_ranks": [
       467
@@ -11223,7 +11223,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 468,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.8244,
     "last_5_weekly_ranks": [
       468
@@ -11240,14 +11240,14 @@
     "pct_1d": 0.05,
     "pct_1w": -2.17,
     "pct_1m": 28.4,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 31518699520,
+    "revenue": 30954000384,
+    "exp_count": 6,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 469,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.8399,
     "last_5_weekly_ranks": [
       469
@@ -11264,19 +11264,19 @@
     "pct_1d": 1.23,
     "pct_1w": 1.67,
     "pct_1m": 11.3,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 19255662592,
+    "revenue": 967846016,
+    "exp_count": 5,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 470,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.8176,
     "last_5_weekly_ranks": [
       470
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 141
   },
   {
@@ -11295,12 +11295,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 471,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.8147,
     "last_5_weekly_ranks": [
       471
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 215
   },
   {
@@ -11319,12 +11319,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 472,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.7916,
     "last_5_weekly_ranks": [
       472
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 469
   },
   {
@@ -11336,19 +11336,19 @@
     "pct_1d": -0.16,
     "pct_1w": 14.66,
     "pct_1m": 27.6,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 22257913856,
+    "revenue": 3088880128,
+    "exp_count": 17,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 473,
-    "delta": 5,
+    "delta": 0,
     "rsl_vs_sector": 0.7503,
     "last_5_weekly_ranks": [
       473
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 8
   },
   {
@@ -11360,14 +11360,14 @@
     "pct_1d": -0.84,
     "pct_1w": -4.59,
     "pct_1m": 24.73,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 137973121024,
+    "revenue": 13799000064,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 474,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 0.83,
     "last_5_weekly_ranks": [
       474
@@ -11384,14 +11384,14 @@
     "pct_1d": -1.81,
     "pct_1w": -9.59,
     "pct_1m": 29.81,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 57342791680,
+    "revenue": 3742799872,
+    "exp_count": 17,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 475,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.8296,
     "last_5_weekly_ranks": [
       475
@@ -11408,14 +11408,14 @@
     "pct_1d": -0.68,
     "pct_1w": 1.37,
     "pct_1m": 7.23,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 73440026624,
+    "revenue": 26442000384,
+    "exp_count": 16,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 476,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 0.8362,
     "last_5_weekly_ranks": [
       476
@@ -11432,9 +11432,9 @@
     "pct_1d": 0.71,
     "pct_1w": 1.35,
     "pct_1m": -14.24,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 15234418688,
+    "revenue": 31964000256,
+    "exp_count": 8,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -11456,19 +11456,19 @@
     "pct_1d": 1.16,
     "pct_1w": 5.81,
     "pct_1m": 16.74,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 69013651456,
+    "revenue": 5081999872,
+    "exp_count": 18,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 478,
-    "delta": 3,
+    "delta": 0,
     "rsl_vs_sector": 0.8173,
     "last_5_weekly_ranks": [
       478
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 33
   },
   {
@@ -11480,8 +11480,8 @@
     "pct_1d": 0.59,
     "pct_1w": -3.16,
     "pct_1m": -17.24,
-    "market_cap": null,
-    "revenue": null,
+    "market_cap": 12851147776,
+    "revenue": 9413880832,
     "exp_count": 0,
     "trend": null,
     "ivr": null,
@@ -11504,9 +11504,9 @@
     "pct_1d": 1.1,
     "pct_1w": -0.54,
     "pct_1m": -2.43,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 27267231744,
+    "revenue": 5831461888,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -11535,7 +11535,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 481,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 0.7875,
     "last_5_weekly_ranks": [
       481
@@ -11552,9 +11552,9 @@
     "pct_1d": -0.62,
     "pct_1w": 1.06,
     "pct_1m": 1.2,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 16098527232,
+    "revenue": 5014151168,
+    "exp_count": 13,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -11583,12 +11583,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 483,
-    "delta": 5,
+    "delta": 0,
     "rsl_vs_sector": 0.7723,
     "last_5_weekly_ranks": [
       483
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 96
   },
   {
@@ -11600,19 +11600,19 @@
     "pct_1d": -0.19,
     "pct_1w": -1.79,
     "pct_1m": -17.2,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 20730261504,
+    "revenue": 8113517056,
+    "exp_count": 10,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 484,
-    "delta": 1,
+    "delta": 0,
     "rsl_vs_sector": 0.7769,
     "last_5_weekly_ranks": [
       484
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 499
   },
   {
@@ -11624,19 +11624,19 @@
     "pct_1d": -0.25,
     "pct_1w": -4.43,
     "pct_1m": -25.69,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 15025778688,
+    "revenue": 30251612160,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 485,
-    "delta": 2,
+    "delta": 0,
     "rsl_vs_sector": 0.7736,
     "last_5_weekly_ranks": [
       485
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 503
   },
   {
@@ -11648,19 +11648,19 @@
     "pct_1d": 1.87,
     "pct_1w": -1.61,
     "pct_1m": -18.7,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 124709314560,
+    "revenue": 45309001728,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 486,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 0.7936,
     "last_5_weekly_ranks": [
       486
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 502
   },
   {
@@ -11672,14 +11672,14 @@
     "pct_1d": -1.4,
     "pct_1w": -8.39,
     "pct_1m": 3.7,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 180590608384,
+    "revenue": 14505794560,
+    "exp_count": 13,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 487,
-    "delta": -3,
+    "delta": 0,
     "rsl_vs_sector": 0.7914,
     "last_5_weekly_ranks": [
       487
@@ -11696,19 +11696,19 @@
     "pct_1d": -0.76,
     "pct_1w": -2.51,
     "pct_1m": 6.75,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 71447961600,
+    "revenue": 13116600320,
+    "exp_count": 16,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 488,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 0.7597,
     "last_5_weekly_ranks": [
       488
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 265
   },
   {
@@ -11720,14 +11720,14 @@
     "pct_1d": -2.41,
     "pct_1w": -9.1,
     "pct_1m": 22.07,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 144434774016,
+    "revenue": 10531000320,
+    "exp_count": 17,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 489,
-    "delta": -6,
+    "delta": 0,
     "rsl_vs_sector": 0.7866,
     "last_5_weekly_ranks": [
       489
@@ -11751,7 +11751,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 490,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.7936,
     "last_5_weekly_ranks": [
       490
@@ -11775,7 +11775,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 491,
-    "delta": -5,
+    "delta": 0,
     "rsl_vs_sector": 0.7785,
     "last_5_weekly_ranks": [
       491
@@ -11799,7 +11799,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 492,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.7642,
     "last_5_weekly_ranks": [
       492
@@ -11816,9 +11816,9 @@
     "pct_1d": 0.72,
     "pct_1w": 2.95,
     "pct_1m": -8.57,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 3403919917056,
+    "revenue": 361808003072,
+    "exp_count": 21,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -11840,9 +11840,9 @@
     "pct_1d": 1.67,
     "pct_1w": 4.3,
     "pct_1m": -6.01,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 12891911168,
+    "revenue": 12938000384,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -11864,9 +11864,9 @@
     "pct_1d": 2.79,
     "pct_1w": 1.42,
     "pct_1m": -12.51,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 83303219200,
+    "revenue": 15431000064,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
@@ -11919,12 +11919,12 @@
     "ivr": null,
     "ivp": null,
     "rank": 497,
-    "delta": 4,
+    "delta": 0,
     "rsl_vs_sector": 0.6808,
     "last_5_weekly_ranks": [
       497
     ],
-    "score": 1,
+    "score": 0,
     "rank_other": 234
   },
   {
@@ -11936,14 +11936,14 @@
     "pct_1d": -2.67,
     "pct_1w": -13.66,
     "pct_1m": 3.34,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 34402091008,
+    "revenue": 5000771072,
+    "exp_count": 15,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 498,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.6844,
     "last_5_weekly_ranks": [
       498
@@ -11967,7 +11967,7 @@
     "ivr": null,
     "ivp": null,
     "rank": 499,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.6765,
     "last_5_weekly_ranks": [
       499
@@ -11984,14 +11984,14 @@
     "pct_1d": -1.23,
     "pct_1w": -10.32,
     "pct_1m": -8.58,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 223664062464,
+    "revenue": 26127935488,
+    "exp_count": 14,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 500,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.6629,
     "last_5_weekly_ranks": [
       500
@@ -12008,14 +12008,14 @@
     "pct_1d": -1.6,
     "pct_1w": -2.59,
     "pct_1m": 4.14,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 303327051776,
+    "revenue": 59891998720,
+    "exp_count": 16,
     "trend": null,
     "ivr": null,
     "ivp": null,
     "rank": 501,
-    "delta": -1,
+    "delta": 0,
     "rsl_vs_sector": 0.6549,
     "last_5_weekly_ranks": [
       501
@@ -12032,9 +12032,9 @@
     "pct_1d": 0.17,
     "pct_1w": -9.41,
     "pct_1m": 12.2,
-    "market_cap": null,
-    "revenue": null,
-    "exp_count": 0,
+    "market_cap": 99557015552,
+    "revenue": 28970999808,
+    "exp_count": 19,
     "trend": null,
     "ivr": null,
     "ivp": null,
